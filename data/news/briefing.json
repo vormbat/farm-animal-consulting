@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-29 10:49 KST",
+  "collected_at": "2026-11-29 20:25 KST",
   "source_url": "https://www.chuksannews.co.kr/news/section_list_all.html?sec_no=2",
   "stale": false,
   "stale_fields": [],
@@ -12,6 +12,14 @@
     "note": "chuksannews.co.kr · 종합",
     "channel": "livestock",
     "items": [
+      {
+        "title": "농협사료 경남지사, 함양산청 가축경매시장에서 ‘명품안심염소’시리즈 홍보",
+        "url": "https://www.chuksannews.co.kr/news/article.html?no=274833",
+        "date": "11.29 11:29",
+        "source": "",
+        "title_en": null,
+        "tags": []
+      },
       {
         "title": "제주양돈농협, 예쁜 농장 벽화그리기 행사",
         "url": "https://www.chuksannews.co.kr/news/article.html?no=274832",
@@ -40,14 +48,6 @@
         "title": "상주축협, 한우탕으로 지역사회 온기 높여",
         "url": "https://www.chuksannews.co.kr/news/article.html?no=274829",
         "date": "11.29 02:11",
-        "source": "",
-        "title_en": null,
-        "tags": []
-      },
-      {
-        "title": "평택축협 사랑부녀회, 김장 김치로 온정 전해",
-        "url": "https://www.chuksannews.co.kr/news/article.html?no=274828",
-        "date": "11.29 02:05",
         "source": "",
         "title_en": null,
         "tags": []
@@ -166,6 +166,14 @@
     "channel": "policy",
     "items": [
       {
+        "title": "인천 강화 소(牛) 농장 예찰 검사에서 구제역이 추가 확인되어 방역관리 강화",
+        "url": "https://www.mafra.go.kr/bbs/home/792/582402/artclView.do",
+        "date": "11.29 17:59",
+        "source": "",
+        "title_en": null,
+        "tags": []
+      },
+      {
         "title": "전남광주통합특별시 나주 육용오리농장 고병원성 조류인플루엔자 발생에 따라 방역관리 강화",
         "url": "https://www.mafra.go.kr/bbs/home/792/582400/artclView.do",
         "date": "11.27 17:07",
@@ -196,14 +204,6 @@
         "source": "",
         "title_en": null,
         "tags": []
-      },
-      {
-        "title": "아이들과 함께 과일왕국에서 만나요!",
-        "url": "https://www.mafra.go.kr/bbs/home/792/582393/artclView.do",
-        "date": "11.27 08:49",
-        "source": "",
-        "title_en": null,
-        "tags": []
       }
     ]
   },
@@ -217,41 +217,41 @@
     "channel": "economy",
     "items": [
       {
-        "title": "펀드매니저 출신 가수 김광진도 한숨…\"요즘 투자 잘 안 된다\"",
-        "url": "https://view.asiae.co.kr/article/2026112910284454971",
-        "date": "11.29 10:30",
+        "title": "'코인 대통령' 당선 2년…비트코인은 왜 반토막 났나 [주末머니]",
+        "url": "https://view.asiae.co.kr/article/2026112710433620518",
+        "date": "11.29 19:00",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "5대 은행 가계대출 이달 2.4조 늘어…신용대출 증가폭 4개월 만에 최대",
-        "url": "https://view.asiae.co.kr/article/2026112909151230936",
-        "date": "11.29 09:15",
+        "title": "국민성장펀드, 현대차·대한항공·두산 등에 4.3조 지원",
+        "url": "https://view.asiae.co.kr/article/2026112917595063590",
+        "date": "11.29 17:59",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[부고]임문택(IBK연금보험 사장)씨 모친상",
-        "url": "https://view.asiae.co.kr/article/2026112820004113870",
-        "date": "11.28 20:00",
+        "title": "NH농협은행, 내년 경영전략 수립…AI 은행 전환 속도",
+        "url": "https://view.asiae.co.kr/article/2026112917502156051",
+        "date": "11.29 17:50",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "\"참으려고 했는데 생방송 중 터져\"…이유 공개한 주식 전문가 \"추가 하락 경고 부담 때문에\"",
-        "url": "https://view.asiae.co.kr/article/2026112809541631331",
-        "date": "11.28 16:29",
+        "title": "그렇게 돈 잃고도?…개미 10명 중 7명 손실, 1년 뒤 주가 전망 물었더니",
+        "url": "https://view.asiae.co.kr/article/2026112914180630613",
+        "date": "11.29 15:09",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "현대차 100만원 간다며 70만원에도 안 팔았는데…5억 '몰빵' 고민에 김구라도 한숨",
-        "url": "https://view.asiae.co.kr/article/2026112813364428663",
-        "date": "11.28 16:18",
+        "title": "\"새옷 살 돈 아꼈다”… 최하위층 여윳돈 5년여만 최대 감소",
+        "url": "https://view.asiae.co.kr/article/2026112914335550907",
+        "date": "11.29 14:33",
         "source": "",
         "title_en": null,
         "tags": []
@@ -268,41 +268,41 @@
     "channel": "society",
     "items": [
       {
-        "title": "趙의장, 일본·호주 순방 마무리…\"한일의회 대화채널 복원\"",
-        "url": "https://www.yna.co.kr/view/AKR20261129003900001",
-        "date": "11.29 10:30",
+        "title": "李대통령 \"조작기소 특검 임명 기준? 종합적으로 보고 판단해야\"",
+        "url": "https://www.yna.co.kr/view/AKR20261129049000001",
+        "date": "11.29 18:30",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "李대통령, 내일 '마약범죄 전면전 범정부 전략회의' 주재",
-        "url": "https://www.yna.co.kr/view/AKR20261129016900001",
-        "date": "11.29 10:07",
+        "title": "李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중\"(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261129041351001",
+        "date": "11.29 17:53",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "강원·제주대학병원, 내달 1일부터 '준보훈병원' 진료 개시",
-        "url": "https://www.yna.co.kr/view/AKR20261129020000504",
-        "date": "11.29 10:05",
+        "title": "李대통령 \"김정은 방중 가능성 있지만 확정 아냐…담담히 대응\"",
+        "url": "https://www.yna.co.kr/view/AKR20261129045900001",
+        "date": "11.29 17:43",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "임광현 \"李대통령, 자본시장대전환위 공동위원장안 단박에 '노'\"",
-        "url": "https://www.yna.co.kr/view/AKR20261129016600001",
-        "date": "11.29 09:43",
+        "title": "與, 국힘 '미래기금 전액삭감' 주장에 \"사실 외면한 정치공세\"",
+        "url": "https://www.yna.co.kr/view/AKR20261129043700001",
+        "date": "11.29 17:16",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "성매매 혐의 사퇴 청주시의원 보궐선거에 시 예산 4억6천만원",
-        "url": "https://www.yna.co.kr/view/AKR20261127121300064",
-        "date": "11.29 08:00",
+        "title": "창당 1천일 혁신당 \"與와 경쟁·국힘 심판…내란격퇴연합 복원\"",
+        "url": "https://www.yna.co.kr/view/AKR20261129040800001",
+        "date": "11.29 16:54",
         "source": "",
         "title_en": null,
         "tags": []
@@ -319,41 +319,41 @@
     "channel": "society",
     "items": [
       {
-        "title": "[청주소식] 응급실 감시체계 운영…\"한랭질환 발생 최소화\"",
-        "url": "https://www.yna.co.kr/view/AKR20261129022300064",
-        "date": "11.29 10:33",
+        "title": "군산 교통정보센터 전산실에서 불…CCTV 운영 차질",
+        "url": "https://www.yna.co.kr/view/AKR20261129054800055",
+        "date": "11.29 20:12",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "용인시, 내달부터 65세 이상 전 시민 대상포진 무료 예방접종",
-        "url": "https://www.yna.co.kr/view/AKR20261126136300061",
-        "date": "11.29 10:31",
+        "title": "경산 식품가공공장 불 2시간여 만에 초진…2층 규모 건물 타",
+        "url": "https://www.yna.co.kr/view/AKR20261129054600053",
+        "date": "11.29 20:09",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "대구 수성구 범어태왕아너스 아파트단지 정전…복구 중",
-        "url": "https://www.yna.co.kr/view/AKR20261129021600053",
-        "date": "11.29 10:20",
+        "title": "[날씨] 월요일 전국 곳곳에 강풍…낮부터는 평년보다 기온 높아",
+        "url": "https://www.yna.co.kr/view/AKR20261129045500004",
+        "date": "11.29 20:00",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[동포의 창] 김치로 잇는 동포와 주민…인천 함박마을서 나눔실천",
-        "url": "https://www.yna.co.kr/view/AKR20261129012200371",
-        "date": "11.29 10:19",
+        "title": "경북 봉화 야산서 불…인력·진화차 투입해 43분 만에 진화(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261129051251053",
+        "date": "11.29 19:40",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[동포의 창] 탈북 청년 석범진 감독 \"축구는 이념의 억압없는 광장\"",
-        "url": "https://www.yna.co.kr/view/AKR20261129020400371",
-        "date": "11.29 10:17",
+        "title": "인천 강화서 구제역 추가 확인…내달 6일까지 집중소독 주간",
+        "url": "https://www.yna.co.kr/view/AKR20261129051500030",
+        "date": "11.29 19:33",
         "source": "",
         "title_en": null,
         "tags": []
@@ -370,41 +370,41 @@
     "channel": "world",
     "items": [
       {
-        "title": "\"암 이전으로 돌아가긴 어렵지만…\" 英왕세자빈 투병기 공개",
-        "url": "https://www.yna.co.kr/view/AKR20261129018100009",
-        "date": "11.29 09:58",
+        "title": "사우디-후티, 홍해 항구 타격전…'제다 보복' 위협에 긴장",
+        "url": "https://www.yna.co.kr/view/AKR20261129054700079",
+        "date": "11.29 20:19",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "\"젤렌스키, '푸틴의 자존심' 크림대교 완파 지시\"",
-        "url": "https://www.yna.co.kr/view/AKR20261129018000009",
-        "date": "11.29 09:55",
+        "title": "트럼프 사위 개발사업에 성난 알바니아…수만명 총리퇴진 시위",
+        "url": "https://www.yna.co.kr/view/AKR20261129054200009",
+        "date": "11.29 20:00",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "\"12월 초 북중정상회담 가능성\"…단둥 압록강변 호텔 예약 중단(종합)",
-        "url": "https://www.yna.co.kr/view/AKR20261129012151073",
-        "date": "11.29 09:48",
+        "title": "남아공의 바오바브나무 구출 작전…뿌리째 뽑혀 밀수출될 뻔",
+        "url": "https://www.yna.co.kr/view/AKR20261129052500009",
+        "date": "11.29 19:26",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "아프간 폭발물 창고 폭발…인근 학교서 10명 사망·110명 부상",
-        "url": "https://www.yna.co.kr/view/AKR20261129018900104",
-        "date": "11.29 09:45",
+        "title": "'한 가구 한 마리'…中 베이징, 도심 전역서 반려견 제한",
+        "url": "https://www.yna.co.kr/view/AKR20261129050800083",
+        "date": "11.29 19:11",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "세계의 날씨(11월29일)",
-        "url": "https://www.yna.co.kr/view/AKR20261129014700009",
-        "date": "11.29 09:01",
+        "title": "\"12월 초 북중정상회담 가능성\"…단둥 압록강변 호텔 예약 중단(종합2보)",
+        "url": "https://www.yna.co.kr/view/AKR20261129012152073",
+        "date": "11.29 19:01",
         "source": "",
         "title_en": null,
         "tags": []
