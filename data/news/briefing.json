@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-29 20:25 KST",
+  "collected_at": "2026-11-30 04:52 KST",
   "source_url": "https://www.chuksannews.co.kr/news/section_list_all.html?sec_no=2",
   "stale": false,
   "stale_fields": [],
@@ -217,6 +217,14 @@
     "channel": "economy",
     "items": [
       {
+        "title": "금융권,10조원대 증안펀드 자금 납입 결정…20조원까지 키우나",
+        "url": "https://view.asiae.co.kr/article/2026112920295772713",
+        "date": "11.29 20:58",
+        "source": "",
+        "title_en": null,
+        "tags": []
+      },
+      {
         "title": "'코인 대통령' 당선 2년…비트코인은 왜 반토막 났나 [주末머니]",
         "url": "https://view.asiae.co.kr/article/2026112710433620518",
         "date": "11.29 19:00",
@@ -247,14 +255,6 @@
         "source": "",
         "title_en": null,
         "tags": []
-      },
-      {
-        "title": "\"새옷 살 돈 아꼈다”… 최하위층 여윳돈 5년여만 최대 감소",
-        "url": "https://view.asiae.co.kr/article/2026112914335550907",
-        "date": "11.29 14:33",
-        "source": "",
-        "title_en": null,
-        "tags": []
       }
     ]
   },
@@ -267,6 +267,22 @@
     "note": "yna.co.kr · 정치",
     "channel": "society",
     "items": [
+      {
+        "title": "한동훈 \"조작제명 바로잡겠다\"…10개월 만에 제명 무효 소송(종합2보)",
+        "url": "https://www.yna.co.kr/view/AKR20261129034652001",
+        "date": "11.29 20:36",
+        "source": "",
+        "title_en": null,
+        "tags": []
+      },
+      {
+        "title": "\"난 100돌이\" 골프실력 공개한 李대통령…\"연습해도 소용없어\"",
+        "url": "https://www.yna.co.kr/view/AKR20261129055200001",
+        "date": "11.29 20:30",
+        "source": "",
+        "title_en": null,
+        "tags": []
+      },
       {
         "title": "李대통령 \"조작기소 특검 임명 기준? 종합적으로 보고 판단해야\"",
         "url": "https://www.yna.co.kr/view/AKR20261129049000001",
@@ -290,22 +306,6 @@
         "source": "",
         "title_en": null,
         "tags": []
-      },
-      {
-        "title": "與, 국힘 '미래기금 전액삭감' 주장에 \"사실 외면한 정치공세\"",
-        "url": "https://www.yna.co.kr/view/AKR20261129043700001",
-        "date": "11.29 17:16",
-        "source": "",
-        "title_en": null,
-        "tags": []
-      },
-      {
-        "title": "창당 1천일 혁신당 \"與와 경쟁·국힘 심판…내란격퇴연합 복원\"",
-        "url": "https://www.yna.co.kr/view/AKR20261129040800001",
-        "date": "11.29 16:54",
-        "source": "",
-        "title_en": null,
-        "tags": []
       }
     ]
   },
@@ -318,6 +318,22 @@
     "note": "yna.co.kr · 사회",
     "channel": "society",
     "items": [
+      {
+        "title": "태백 등 강원 11곳 강풍주의보 발효",
+        "url": "https://www.yna.co.kr/view/AKR20261129059200527",
+        "date": "11.30 00:04",
+        "source": "",
+        "title_en": null,
+        "tags": []
+      },
+      {
+        "title": "군산 도시통합센터 전산실에서 불…교통 신호 체계 복구 중(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261129054851055",
+        "date": "11.29 21:59",
+        "source": "",
+        "title_en": null,
+        "tags": []
+      },
       {
         "title": "군산 교통정보센터 전산실에서 불…CCTV 운영 차질",
         "url": "https://www.yna.co.kr/view/AKR20261129054800055",
@@ -341,22 +357,6 @@
         "source": "",
         "title_en": null,
         "tags": []
-      },
-      {
-        "title": "경북 봉화 야산서 불…인력·진화차 투입해 43분 만에 진화(종합)",
-        "url": "https://www.yna.co.kr/view/AKR20261129051251053",
-        "date": "11.29 19:40",
-        "source": "",
-        "title_en": null,
-        "tags": []
-      },
-      {
-        "title": "인천 강화서 구제역 추가 확인…내달 6일까지 집중소독 주간",
-        "url": "https://www.yna.co.kr/view/AKR20261129051500030",
-        "date": "11.29 19:33",
-        "source": "",
-        "title_en": null,
-        "tags": []
       }
     ]
   },
@@ -370,41 +370,41 @@
     "channel": "world",
     "items": [
       {
-        "title": "사우디-후티, 홍해 항구 타격전…'제다 보복' 위협에 긴장",
-        "url": "https://www.yna.co.kr/view/AKR20261129054700079",
-        "date": "11.29 20:19",
+        "title": "\"스페인 총선, 보수·극우 연합 과반 가능성\"",
+        "url": "https://www.yna.co.kr/view/AKR20261130001551082",
+        "date": "11.30 04:44",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "트럼프 사위 개발사업에 성난 알바니아…수만명 총리퇴진 시위",
-        "url": "https://www.yna.co.kr/view/AKR20261129054200009",
-        "date": "11.29 20:00",
+        "title": "트럼프 '마가운동'의 미래는…\"선거참패 후 공화당 내전 직면\"",
+        "url": "https://www.yna.co.kr/view/AKR20261130001600071",
+        "date": "11.30 04:33",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "남아공의 바오바브나무 구출 작전…뿌리째 뽑혀 밀수출될 뻔",
-        "url": "https://www.yna.co.kr/view/AKR20261129052500009",
-        "date": "11.29 19:26",
+        "title": "[속보] \"스페인 극우당 최대 48석\"…보수·극우 연합 과반 가능성",
+        "url": "https://www.yna.co.kr/view/AKR20261130001700082",
+        "date": "11.30 04:14",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "'한 가구 한 마리'…中 베이징, 도심 전역서 반려견 제한",
-        "url": "https://www.yna.co.kr/view/AKR20261129050800083",
-        "date": "11.29 19:11",
+        "title": "[속보] \"스페인 총선 집권 사회당 최대 124석, 보수 국민당 최대 134석\"",
+        "url": "https://www.yna.co.kr/view/AKR20261130001500082",
+        "date": "11.30 04:11",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "\"12월 초 북중정상회담 가능성\"…단둥 압록강변 호텔 예약 중단(종합2보)",
-        "url": "https://www.yna.co.kr/view/AKR20261129012152073",
-        "date": "11.29 19:01",
+        "title": "이스라엘, '팔레스타인 테러범 사형 의무화' 개정법 첫 적용",
+        "url": "https://www.yna.co.kr/view/AKR20261130001400079",
+        "date": "11.30 03:27",
         "source": "",
         "title_en": null,
         "tags": []
