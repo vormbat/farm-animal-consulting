@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-30 11:24 KST",
+  "collected_at": "2026-11-30 21:52 KST",
   "source_url": "https://www.chuksannews.co.kr/news/section_list_all.html?sec_no=2",
   "stale": false,
   "stale_fields": [],
@@ -13,6 +13,30 @@
     "channel": "livestock",
     "items": [
       {
+        "title": "농림축산검역본부-축산신문 공동기획 ‘항생제 내성 관리' ['3']",
+        "url": "https://www.chuksannews.co.kr/news/article.html?no=274836",
+        "date": "11.30 17:28",
+        "source": "",
+        "title_en": null,
+        "tags": []
+      },
+      {
+        "title": "PED 방어항체 보유율 하락, 백신접종·차단방역 철저를",
+        "url": "https://www.chuksannews.co.kr/news/article.html?no=274835",
+        "date": "11.30 17:08",
+        "source": "",
+        "title_en": null,
+        "tags": []
+      },
+      {
+        "title": "세바코리아, 12월 3일 돼지 호흡기질병 웨비나 개최",
+        "url": "https://www.chuksannews.co.kr/news/article.html?no=274834",
+        "date": "11.30 16:25",
+        "source": "",
+        "title_en": null,
+        "tags": []
+      },
+      {
         "title": "농협사료 경남지사, 함양산청 가축경매시장에서 ‘명품안심염소’시리즈 홍보",
         "url": "https://www.chuksannews.co.kr/news/article.html?no=274833",
         "date": "11.29 11:29",
@@ -24,30 +48,6 @@
         "title": "제주양돈농협, 예쁜 농장 벽화그리기 행사",
         "url": "https://www.chuksannews.co.kr/news/article.html?no=274832",
         "date": "11.29 02:19",
-        "source": "",
-        "title_en": null,
-        "tags": []
-      },
-      {
-        "title": "진천축협, 취약계층에 사랑의 유정란 기탁",
-        "url": "https://www.chuksannews.co.kr/news/article.html?no=274831",
-        "date": "11.29 02:18",
-        "source": "",
-        "title_en": null,
-        "tags": []
-      },
-      {
-        "title": "원주축협, 10년째 김장 나누며 지역과 소통",
-        "url": "https://www.chuksannews.co.kr/news/article.html?no=274830",
-        "date": "11.29 02:17",
-        "source": "",
-        "title_en": null,
-        "tags": []
-      },
-      {
-        "title": "상주축협, 한우탕으로 지역사회 온기 높여",
-        "url": "https://www.chuksannews.co.kr/news/article.html?no=274829",
-        "date": "11.29 02:11",
         "source": "",
         "title_en": null,
         "tags": []
@@ -64,41 +64,41 @@
     "channel": "livestock",
     "items": [
       {
-        "title": "[탐방] 한국종축개량협회 경기인천북부지역본부",
-        "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=332770",
-        "date": "11.30 09:32",
+        "title": "한우자조금 대의원회 파행, 사업예산 꺼내보지도 못해",
+        "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=332625",
+        "date": "11.30 17:17",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[특별기획시리즈] 음성공판장 명품한우 ⑩10월 최고의 소",
-        "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=332769",
-        "date": "11.30 09:30",
+        "title": "농협 축산물위생교육원, 다음달 24일까지 ‘식육 종합 마스터과정’ 교육 실시",
+        "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=332759",
+        "date": "11.30 17:17",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "‘한우 비서’ 서비스 첫 공개…데이터로 축산업 혁신 모색",
-        "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=332768",
-        "date": "11.30 09:22",
+        "title": "농협경제지주 축산물위생교육원, 식육 처리 전문인력 육성",
+        "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=332760",
+        "date": "11.30 17:17",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[인터뷰] 이재식 농림축산식품부 축산정책국장",
-        "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=332767",
-        "date": "11.30 09:20",
+        "title": "농협 축산경제, 축산관련종사자교육 개편 사전 설명회 개최",
+        "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=332762",
+        "date": "11.30 17:15",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[나눔축산운동] NH-아문디자산운용, 나눔축산운동본부에 방역기금 1억 원 전달",
-        "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=332766",
-        "date": "11.30 09:18",
+        "title": "농협목우촌, 창립 20주년 기념 ‘대고객 감사제’ 진행",
+        "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=332763",
+        "date": "11.30 17:15",
         "source": "",
         "title_en": null,
         "tags": []
@@ -174,6 +174,14 @@
         "tags": []
       },
       {
+        "title": "‘제2의 라면’ 함께 키울 파트너 찾는다 「2027 NEXT K-푸드 매칭 컨퍼런스」 개최",
+        "url": "https://www.mafra.go.kr/bbs/home/792/582412/artclView.do",
+        "date": "11.30 11:14",
+        "source": "",
+        "title_en": null,
+        "tags": []
+      },
+      {
         "title": "한농대 졸업생 2026년 우수 영농 정착 사례집 ‘상상 그 이상의 꿈이 이루어진다’ 발간",
         "url": "https://www.mafra.go.kr/bbs/home/792/582411/artclView.do",
         "date": "11.30 08:56",
@@ -196,14 +204,6 @@
         "source": "",
         "title_en": null,
         "tags": []
-      },
-      {
-        "title": "농식품부, 폭염 등에 따른 배 열과 피해농가에 재해복구비 지원",
-        "url": "https://www.mafra.go.kr/bbs/home/792/582408/artclView.do",
-        "date": "11.30 08:51",
-        "source": "",
-        "title_en": null,
-        "tags": []
       }
     ]
   },
@@ -217,41 +217,41 @@
     "channel": "economy",
     "items": [
       {
-        "title": "노동부, DL그룹 이해욱 회장 갑질 논란 경위 파악 중",
-        "url": "https://view.asiae.co.kr/article/2026113011165867451",
-        "date": "11.30 11:16",
+        "title": "1주택 종부세 14억까지 안내…비거주 예외 인정 3년→4년",
+        "url": "https://view.asiae.co.kr/article/2026113019524770265",
+        "date": "11.30 19:52",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "증안펀드, 오늘부터 출자기관 납입 개시…규모 확대도 논의",
-        "url": "https://view.asiae.co.kr/article/2026113010045706963",
-        "date": "11.30 11:12",
+        "title": "차기 KB국민은행장 후보에…서기원 KB국민은행 경영기획그룹대표 부행장",
+        "url": "https://view.asiae.co.kr/article/2026113017411088601",
+        "date": "11.30 17:41",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[빚에서 빛으로]\"빚 탕감 넘어 재기로…금융·고용·복지 함께 풀어야\"",
-        "url": "https://view.asiae.co.kr/article/2026113004154486886",
-        "date": "11.30 11:10",
+        "title": "[속보]KB국민은행장 최종후보 '72년생' 서기원 부행장 추천",
+        "url": "https://view.asiae.co.kr/article/2026113017241022998",
+        "date": "11.30 17:24",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[빚에서 빛으로]빚 3000만원에 무너졌던 열아홉 청년…대학생이 되다",
-        "url": "https://view.asiae.co.kr/article/2026112813513751100",
-        "date": "11.30 11:10",
+        "title": "\"전 국민 거지 되길 바라나\" 김우리, 6000만원 종부세에 분통",
+        "url": "https://view.asiae.co.kr/article/2026113016502573559",
+        "date": "11.30 17:16",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "게임팩 하나에 자동차 몇 대 값…1985년판 슈퍼마리오의 위엄",
-        "url": "https://view.asiae.co.kr/article/2026113010520684284",
-        "date": "11.30 10:55",
+        "title": "신한베트남은행에 해킹 공격…인터넷뱅킹 한때 중단",
+        "url": "https://view.asiae.co.kr/article/2026113016065067391",
+        "date": "11.30 16:06",
         "source": "",
         "title_en": null,
         "tags": []
@@ -268,41 +268,41 @@
     "channel": "society",
     "items": [
       {
-        "title": "국힘 \"李대통령, 집값 전망에 장밋빛 딴세상…후안무치 궤변\"",
-        "url": "https://www.yna.co.kr/view/AKR20261130072100001",
-        "date": "11.30 11:19",
+        "title": "법관대표들 \"재판독립 뿌리째 흔드는 부당한 탄핵 반대\"(종합2보)",
+        "url": "https://www.yna.co.kr/view/AKR20261130170052004",
+        "date": "11.30 21:34",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[영상] 日, 홋카이도에 고속활공탄 배치한다…'반격능력' 확보 본격화",
-        "url": "https://www.yna.co.kr/view/AKR20261130065900704",
-        "date": "11.30 11:18",
+        "title": "국힘 \"'부당탄핵 반대' 법관 용기에 박수…대통령 재판재개해야\"",
+        "url": "https://www.yna.co.kr/view/AKR20261130171800001",
+        "date": "11.30 21:30",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "오세훈, 민주당에 \"청년 고용부터 살린 뒤 정년 연장 말하라\"",
-        "url": "https://www.yna.co.kr/view/AKR20261130077000004",
-        "date": "11.30 11:15",
+        "title": "김일성 이후 44년만의 北최고지도자 국빈방중…'파격예우' 받을까(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261130111251504",
+        "date": "11.30 21:04",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "6·25 참전 그리스 지휘관 아들, 韓 참전용사와 화상으로 만난다",
-        "url": "https://www.yna.co.kr/view/AKR20261130040800004",
-        "date": "11.30 11:15",
+        "title": "중국, 한미일 생산 PPS에 반덤핑 관세 5년 연장 결정",
+        "url": "https://www.yna.co.kr/view/AKR20261130171900089",
+        "date": "11.30 21:03",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "국힘, 굿즈 스토어 '국힘굿힘' 개설…여성 정책 숏폼 공모전도",
-        "url": "https://www.yna.co.kr/view/AKR20261130071100001",
-        "date": "11.30 11:13",
+        "title": "'지방 선거 앞두고 문자 발송 혐의'…함명준 강원 고성군수 송치",
+        "url": "https://www.yna.co.kr/view/AKR20261130171700062",
+        "date": "11.30 20:50",
         "source": "",
         "title_en": null,
         "tags": []
@@ -319,41 +319,41 @@
     "channel": "society",
     "items": [
       {
-        "title": "강원도, 조선 왕실 백자 원료 '양구백토' 12월 지질명소 선정",
-        "url": "https://www.yna.co.kr/view/AKR20261130076400062",
-        "date": "11.30 11:19",
+        "title": "법관대표들 \"재판독립 뿌리째 흔드는 부당한 탄핵 반대\"(종합2보)",
+        "url": "https://www.yna.co.kr/view/AKR20261130170052004",
+        "date": "11.30 21:34",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "프로야구 LG, 잠실 마지막 행사 '러브기빙데이'서 1억여원 기부",
-        "url": "https://www.yna.co.kr/view/AKR20261130078500007",
-        "date": "11.30 11:18",
+        "title": "중수청, 430명 경력채용…변호사·회계사 자격 소지자 등 대상(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261130162351004",
+        "date": "11.30 21:25",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "중등교원 임용시험서 부정행위 13건…\"AI 활용 적발 안돼\"",
-        "url": "https://www.yna.co.kr/view/AKR20261130072400530",
-        "date": "11.30 11:16",
+        "title": "전남 서해 먼바다 풍랑주의보 해제",
+        "url": "https://www.yna.co.kr/view/AKR20261130172500527",
+        "date": "11.30 21:03",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "양주서 지인들과 낚시하러 온 70대 숨진 채 발견",
-        "url": "https://www.yna.co.kr/view/AKR20261130077600060",
-        "date": "11.30 11:16",
+        "title": "남해 동부 먼바다에 풍랑주의보",
+        "url": "https://www.yna.co.kr/view/AKR20261130172400527",
+        "date": "11.30 21:02",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "김건안 전남광주시의원 협심증으로 쓰러져 병원 이송",
-        "url": "https://www.yna.co.kr/view/AKR20261130077800054",
-        "date": "11.30 11:16",
+        "title": "임은정 \"행안부 감찰 사안 아냐…직언 아끼지 않을 것\"(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261130125351055",
+        "date": "11.30 20:33",
         "source": "",
         "title_en": null,
         "tags": []
@@ -370,41 +370,41 @@
     "channel": "world",
     "items": [
       {
-        "title": "잠룡들 물밑경쟁 시작됐나…美대선주자 추대단체 '우후죽순'",
-        "url": "https://www.yna.co.kr/view/AKR20261130076200009",
-        "date": "11.30 11:18",
+        "title": "트럼프 \"이스라엘, 새 정부 구성전까지 이란 공격안돼\"(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261130172951009",
+        "date": "11.30 21:48",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[영상] 日, 홋카이도에 고속활공탄 배치한다…'반격능력' 확보 본격화",
-        "url": "https://www.yna.co.kr/view/AKR20261130065900704",
-        "date": "11.30 11:18",
+        "title": "트럼프 \"이스라엘, 새 정부 구성전까지 이란 공격안돼\"",
+        "url": "https://www.yna.co.kr/view/AKR20261130172900009",
+        "date": "11.30 21:15",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "日기업 '운동부 학생 채용 우대' 내건 이유…\"AI시대 소통 중요\"",
-        "url": "https://www.yna.co.kr/view/AKR20261130071000009",
-        "date": "11.30 11:12",
+        "title": "ICC, 두테르테 필리핀 전 대통령 '반인도 범죄' 재판 시작(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261130165651098",
+        "date": "11.30 21:06",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "스페인 차기총리 유력 페이호…자수성가한 관료 출신 리더",
-        "url": "https://www.yna.co.kr/view/AKR20261130069700009",
-        "date": "11.30 11:09",
+        "title": "중국, 한미일 생산 PPS에 반덤핑 관세 5년 연장 결정",
+        "url": "https://www.yna.co.kr/view/AKR20261130171900089",
+        "date": "11.30 21:03",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "방글라 당국, '인신매매 위기' 로힝야족 난민 등 317명 구조",
-        "url": "https://www.yna.co.kr/view/AKR20261130055500009",
-        "date": "11.30 11:06",
+        "title": "교정차랑 몰고 탈주한 美임산부 수감자 나흘만에 붙잡혀",
+        "url": "https://www.yna.co.kr/view/AKR20261130171000009",
+        "date": "11.30 20:25",
         "source": "",
         "title_en": null,
         "tags": []
