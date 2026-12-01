@@ -1,16 +1,16 @@
 {
-  "collected_at": "2026-12-01 00:36 KST",
+  "collected_at": "2026-12-02 07:44 KST",
   "source_url": "https://www.poultry.or.kr/",
   "stale": false,
   "stale_fields": [],
-  "date_label": "11/30",
+  "date_label": "12/01",
   "rows": [
     {
       "grade": "대",
       "spec": "1.6kg이상",
       "unit": "원/kg",
-      "today": 1400,
-      "yesterday": 1300,
+      "today": 1500,
+      "yesterday": 1400,
       "last_month": 1500,
       "last_year": 1600
     },
@@ -18,8 +18,8 @@
       "grade": "중",
       "spec": "1.6kg미만~1.4kg이상",
       "unit": "원/kg",
-      "today": 1500,
-      "yesterday": 1400,
+      "today": 1600,
+      "yesterday": 1500,
       "last_month": 1600,
       "last_year": 1700
     },
@@ -27,8 +27,8 @@
       "grade": "소",
       "spec": "1.4kg미만",
       "unit": "원/kg",
-      "today": 1600,
-      "yesterday": 1500,
+      "today": 1700,
+      "yesterday": 1600,
       "last_month": 1700,
       "last_year": 1800
     },
@@ -37,7 +37,7 @@
       "spec": null,
       "unit": "원/마리",
       "today": 420,
-      "yesterday": 520,
+      "yesterday": 420,
       "last_month": 620,
       "last_year": 720
     }
