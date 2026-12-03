@@ -1,15 +1,15 @@
 {
-  "collected_at": "2026-11-14 11:36 KST",
+  "collected_at": "2026-12-04 06:42 KST",
   "source_url": "https://kegg.or.kr/board/view3?Ncode=breed&number=107",
   "stale": false,
   "stale_fields": [],
   "title": "중추가격",
   "post_url": "https://kegg.or.kr/board/view3?Ncode=breed&number=107",
-  "image_url": "https://kegg.or.kr/upload/bea93944ca50f2322327ff0dd4fd577c.jpg",
+  "image_url": "https://kegg.or.kr/upload/78a8dc5237c1f75bb9dbfda8cc1afbcd.jpg",
   "unit": "원/마리",
-  "latest": 7150,
+  "latest": 7000,
   "latest_year": 2026,
-  "latest_month": 9,
+  "latest_month": 10,
   "years": [
     {
       "year": 2026,
@@ -23,11 +23,11 @@
         7400,
         7400,
         7150,
-        null,
+        7000,
         null,
         null
       ],
-      "average": 6903
+      "average": 6913
     },
     {
       "year": 2025,
