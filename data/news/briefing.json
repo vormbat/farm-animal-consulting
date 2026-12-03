@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-02 19:00 KST",
+  "collected_at": "2026-12-03 23:24 KST",
   "source_url": "https://www.chuksannews.co.kr/news/section_list_all.html?sec_no=2",
   "stale": false,
   "stale_fields": [],
@@ -13,41 +13,41 @@
     "channel": "livestock",
     "items": [
       {
-        "title": "예산축협, 김장철 맞아 한돈 소비촉진 행사",
-        "url": "https://www.chuksannews.co.kr/news/article.html?no=274939",
-        "date": "12.02 17:36",
+        "title": "울산축협, ‘공명선거 실천 교육’ 실시",
+        "url": "https://www.chuksannews.co.kr/news/article.html?no=274945",
+        "date": "12.03 17:47",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "부여축협, 정성을 담아 버무린 김장김치 나눔 '훈훈'",
-        "url": "https://www.chuksannews.co.kr/news/article.html?no=274938",
-        "date": "12.02 17:31",
+        "title": "내년도 농식품부 예산 22조8천536억원 확정…역대 최대",
+        "url": "https://www.chuksannews.co.kr/news/article.html?no=274944",
+        "date": "12.03 14:14",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "내년 총사업물량 4조8천855억원 목표 수립",
-        "url": "https://www.chuksannews.co.kr/news/article.html?no=274937",
-        "date": "12.02 14:22",
+        "title": "축산환경관리원, 축산 특화 악취분석실 구축",
+        "url": "https://www.chuksannews.co.kr/news/article.html?no=274943",
+        "date": "12.03 14:13",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "조합원 지원 강화…올드림사료 7만5천톤 목표",
-        "url": "https://www.chuksannews.co.kr/news/article.html?no=274936",
-        "date": "12.02 14:21",
+        "title": "저탄소 축산물 인증 농장 903호로 확대",
+        "url": "https://www.chuksannews.co.kr/news/article.html?no=274942",
+        "date": "12.03 14:12",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "신용·경제 상임이사 전문경영인 체제 도입키로",
-        "url": "https://www.chuksannews.co.kr/news/article.html?no=274935",
-        "date": "12.02 14:20",
+        "title": "농협 축산경제 신임 상무에 정용식 음성공판장장",
+        "url": "https://www.chuksannews.co.kr/news/article.html?no=274941",
+        "date": "12.03 10:10",
         "source": "",
         "title_en": null,
         "tags": []
@@ -63,6 +63,14 @@
     "note": "aflnews.co.kr · 축산",
     "channel": "livestock",
     "items": [
+      {
+        "title": "민경천 한우자조금관리위원장, 사퇴 입장 밝혀",
+        "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=333065",
+        "date": "12.03 14:07",
+        "source": "",
+        "title_en": null,
+        "tags": []
+      },
       {
         "title": "축산유통업계, “이대론 줄도산”...정부·국회 향해 현안 해결 촉구",
         "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=332980",
@@ -94,14 +102,6 @@
         "source": "",
         "title_en": null,
         "tags": []
-      },
-      {
-        "title": "농협 축산물위생교육원, 다음달 24일까지 ‘식육 종합 마스터과정’ 교육 실시",
-        "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=332759",
-        "date": "11.30 17:17",
-        "source": "",
-        "title_en": null,
-        "tags": []
       }
     ]
   },
@@ -115,41 +115,41 @@
     "channel": "livestock",
     "items": [
       {
-        "title": "최적의 분무 입자로 차단방역엔 복합 방역기 ‘바이킬러’",
-        "url": "https://www.pignpork.com/news/articleView.html?idxno=20366",
-        "date": "12.02 14:11",
+        "title": "미국의 돼지 육성률 향상 프로젝트에서 배울 10가지",
+        "url": "https://www.pignpork.com/news/articleView.html?idxno=20359",
+        "date": "12.03 06:00",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "먹는 횟수도 양도 줄었다… ‘감식사회’가 바꾸는 돼지고기 소비",
-        "url": "https://www.pignpork.com/news/articleView.html?idxno=20290",
-        "date": "12.02 07:50",
+        "title": "정부, 내년도 사료 원료 할당관세 0%…옥수수 1,100만톤 등 지원",
+        "url": "https://www.pignpork.com/news/articleView.html?idxno=20362",
+        "date": "12.03 05:57",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "경북 예천 구제역 방역지역 이동제한 해제",
-        "url": "https://www.pignpork.com/news/articleView.html?idxno=20358",
-        "date": "12.02 07:43",
+        "title": "냄새저감·방역 투자 막는 사육제한… “두수 유지 전제 개선을”",
+        "url": "https://www.pignpork.com/news/articleView.html?idxno=20368",
+        "date": "12.03 05:41",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "우리가 모르는 섬유소 이야기【1】배부른 모돈은 싸우지 않는다",
-        "url": "https://www.pignpork.com/news/articleView.html?idxno=20232",
-        "date": "12.02 05:46",
+        "title": "구제역 백신 국산화 어디까지 왔나… 상용화 속도 낸다",
+        "url": "https://www.pignpork.com/news/articleView.html?idxno=20369",
+        "date": "12.03 05:33",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "김경욱 충북 청년분과위원장 “선후배 한돈인 소통의 가교 될 것”",
-        "url": "https://www.pignpork.com/news/articleView.html?idxno=20357",
-        "date": "12.02 05:45",
+        "title": "곤충사료 양돈 적용 가능성 살핀다… 16일 심포지엄 개최",
+        "url": "https://www.pignpork.com/news/articleView.html?idxno=20364",
+        "date": "12.03 05:27",
         "source": "",
         "title_en": null,
         "tags": []
@@ -166,41 +166,41 @@
     "channel": "policy",
     "items": [
       {
-        "title": "농림축산식품부·교육부, 농어촌유학 활성화 토론회(포럼) 공동 개최",
-        "url": "https://www.mafra.go.kr/bbs/home/792/582474/artclView.do",
-        "date": "12.02 08:48",
+        "title": "2027년 농어촌 기본소득 시범사업 신규 참여지역으로 19개 군 선정",
+        "url": "https://www.mafra.go.kr/bbs/home/792/582497/artclView.do",
+        "date": "12.03 15:58",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "농관원-생태원, 사료용 유전자변형생물체(LMO, 이하 ‘LMO’) 안전관리 원스톱 협업망 구축",
-        "url": "https://www.mafra.go.kr/bbs/home/792/582473/artclView.do",
-        "date": "12.02 08:47",
+        "title": "농어촌상생협력기금에 정부 출연 근거 마련 ｢자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법｣ 개정안 본회의 통과",
+        "url": "https://www.mafra.go.kr/bbs/home/792/582490/artclView.do",
+        "date": "12.03 08:51",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "반려동물사료, 농관원이 꼼꼼히 살핍니다",
-        "url": "https://www.mafra.go.kr/bbs/home/792/582472/artclView.do",
-        "date": "12.02 08:46",
+        "title": "송미령 농식품부 장관, 한식 셰프들과 한식산업 발전 및 글로벌 미래 인재 양성 방안 논의",
+        "url": "https://www.mafra.go.kr/bbs/home/792/582489/artclView.do",
+        "date": "12.03 08:49",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "K-스마트팜의 새로운 진출무대, 이번엔 중남미",
-        "url": "https://www.mafra.go.kr/bbs/home/792/582471/artclView.do",
-        "date": "12.02 08:45",
+        "title": "농림축산식품부 장관, 공공거점동물병원 현장 방문",
+        "url": "https://www.mafra.go.kr/bbs/home/792/582488/artclView.do",
+        "date": "12.03 08:48",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "산업 경쟁력 강화 및 민생 안정을 위해 내년도 할당관세 추진",
-        "url": "https://www.mafra.go.kr/bbs/home/792/582470/artclView.do",
-        "date": "12.02 08:42",
+        "title": "농산물유통 혁신 이끄는 주인공들 한자리에",
+        "url": "https://www.mafra.go.kr/bbs/home/792/582487/artclView.do",
+        "date": "12.03 08:47",
         "source": "",
         "title_en": null,
         "tags": []
@@ -217,41 +217,41 @@
     "channel": "economy",
     "items": [
       {
-        "title": "기업이 위험 떠안는 PRS…금감원, 증권사 회계처리 대출채권으로",
-        "url": "https://view.asiae.co.kr/article/2026120217325777451",
-        "date": "12.02 17:32",
+        "title": "중앙일보 새 대표에 이석준 CJ미래경영연구원장 내정",
+        "url": "https://view.asiae.co.kr/article/2026120319011828085",
+        "date": "12.03 19:01",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "'화폐사랑' 시상식 등장한 신현송…\"화폐, 지급수단 이상의 의미\"",
-        "url": "https://view.asiae.co.kr/article/2026120216411570510",
-        "date": "12.02 16:45",
+        "title": "2032년 전세계 일자리 1억2800만 개 사라진다",
+        "url": "https://view.asiae.co.kr/article/2026120318010548831",
+        "date": "12.03 18:26",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "오유경 식약처장 \"아파트 10층 높이 신약 심사자료, AI 비서가 검토\"",
-        "url": "https://view.asiae.co.kr/article/2026120216425303973",
-        "date": "12.02 16:42",
+        "title": "담양·고흥·영광 등 19개 군, 농어촌 기본소득 시범사업 추가 선정",
+        "url": "https://view.asiae.co.kr/article/2026120317571239832",
+        "date": "12.03 17:57",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "안덕수 신임 국세청장 \"'민생체감 세정혁신단' 출범해 체계적 세정지원\"",
-        "url": "https://view.asiae.co.kr/article/2026120211295863755",
-        "date": "12.02 16:30",
+        "title": "\"주식, 오전 '이 시간' 노려라\"…올해만 63억 번 고수의 조언",
+        "url": "https://view.asiae.co.kr/article/2026120316165983005",
+        "date": "12.03 17:21",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "\"부장님 보니 정말 싫어지네요\" 확 달라진 2030…승진 시켜줄까 '덜덜' 떠는 까닭",
-        "url": "https://view.asiae.co.kr/article/2026120216060808935",
-        "date": "12.02 16:26",
+        "title": "우리은행, 천주교 '세계청년대회' 은행권 파트너 됐다",
+        "url": "https://view.asiae.co.kr/article/2026120316210902580",
+        "date": "12.03 17:21",
         "source": "",
         "title_en": null,
         "tags": []
@@ -268,41 +268,41 @@
     "channel": "society",
     "items": [
       {
-        "title": "李대통령, 이태현 KBS 사장 임명…'국민추천위' 거쳐 제청",
-        "url": "https://www.yna.co.kr/view/AKR20261202178900001",
-        "date": "12.02 18:47",
+        "title": "이기인 \"曺탄핵 반대해달라\"…李대통령 \"이런데서 그런 얘기 안돼\"",
+        "url": "https://www.yna.co.kr/view/AKR20261203194800001",
+        "date": "12.03 21:55",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "공소청, '정원오 의혹 제기' 김재섭 선거법 위반 무혐의 결론(종합)",
-        "url": "https://www.yna.co.kr/view/AKR20261202172451004",
-        "date": "12.02 18:36",
+        "title": "사격장서 총기 안전점검하던 해병대 장교 총상…병원 후송",
+        "url": "https://www.yna.co.kr/view/AKR20261203193900053",
+        "date": "12.03 20:58",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "한미 국방회담 앞두고…전작권 전환 후 '병렬형' 지휘구조 부상(종합)",
-        "url": "https://www.yna.co.kr/view/AKR20261202061351504",
-        "date": "12.02 18:26",
+        "title": "국민주권의날 국회 기념식…조의장 \"민주주의 성취, 민생 온기로\"",
+        "url": "https://www.yna.co.kr/view/AKR20261203189000001",
+        "date": "12.03 19:57",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "경제계·재외공관장 한자리에…수출 1조달러시대 새 시장 모색(종합)",
-        "url": "https://www.yna.co.kr/view/AKR20261202116151003",
-        "date": "12.02 18:25",
+        "title": "李대통령 \"내란가담 철저 단죄…개헌 비롯한 제도적 장치 확고히 \"",
+        "url": "https://www.yna.co.kr/view/AKR20261203183700001",
+        "date": "12.03 19:45",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "\"北 운용가능 핵탄두 상당 증가…김정은 핵 사용 오판 가능성도\"(종합)",
-        "url": "https://www.yna.co.kr/view/AKR20261202090351504",
-        "date": "12.02 18:09",
+        "title": "외교부 내년 예산 3조6천93억원…0.2% 줄어 2년째 감소",
+        "url": "https://www.yna.co.kr/view/AKR20261203190700504",
+        "date": "12.03 19:30",
         "source": "",
         "title_en": null,
         "tags": []
@@ -319,41 +319,41 @@
     "channel": "society",
     "items": [
       {
-        "title": "충남대-공주대 통합, 충남대 구성원 찬반 재투표서 가결",
-        "url": "https://www.yna.co.kr/view/AKR20261202178700063",
-        "date": "12.02 18:48",
+        "title": "'계엄 2년' 옹호 집회 잇달아…시민들 \"역사 거꾸로 가나\"(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261203135851004",
+        "date": "12.03 21:31",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "공소청, '정원오 의혹 제기' 김재섭 선거법 위반 무혐의 결론(종합)",
-        "url": "https://www.yna.co.kr/view/AKR20261202172451004",
-        "date": "12.02 18:36",
+        "title": "사격장서 총기 안전점검하던 해병대 장교 총상…병원 후송",
+        "url": "https://www.yna.co.kr/view/AKR20261203193900053",
+        "date": "12.03 20:58",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "여수산단 공장서 석탄 더미 무너져 1명 사망·1명 중상(종합)",
-        "url": "https://www.yna.co.kr/view/AKR20261202154151054",
-        "date": "12.02 18:33",
+        "title": "인천 산곡동 아파트서 전기설비 폭발…3명 화상·한때 정전",
+        "url": "https://www.yna.co.kr/view/AKR20261203193400065",
+        "date": "12.03 20:56",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "경찰, '심야 소집 갑질' DL그룹 회장 수사…강서경찰서 배당",
-        "url": "https://www.yna.co.kr/view/AKR20261202177900004",
-        "date": "12.02 18:25",
+        "title": "'AI커닝' 세무사시험 수석 구속영장 기각…\"증거인멸 우려 적어\"(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261203051351004",
+        "date": "12.03 20:26",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "예산부족에 이달 필수의료 전공의 수련수당 40% 삭감…의료계 반발",
-        "url": "https://www.yna.co.kr/view/AKR20261202175500530",
-        "date": "12.02 18:20",
+        "title": "[속보] 세무사 수석 구속영장 기각…\"증거인멸 염려 적어\"",
+        "url": "https://www.yna.co.kr/view/AKR20261203193200004",
+        "date": "12.03 20:09",
         "source": "",
         "title_en": null,
         "tags": []
@@ -370,41 +370,41 @@
     "channel": "world",
     "items": [
       {
-        "title": "이스라엘 국방부 \"차세대 방공체계 '애로4' 첫 비행시험 성공\"",
-        "url": "https://www.yna.co.kr/view/AKR20261202178400079",
-        "date": "12.02 18:42",
+        "title": "EU, 러시아인 관광비자 제한…프랑스 \"절반으로 줄일 것\"",
+        "url": "https://www.yna.co.kr/view/AKR20261203198300082",
+        "date": "12.03 23:09",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "김정은 방문 유력 톈진은…北최고지도자 방중 '단골 코스'",
-        "url": "https://www.yna.co.kr/view/AKR20261202178000009",
-        "date": "12.02 18:35",
+        "title": "케냐, 원유 발견 14년 만에 상업 생산…본격 산유국 대열에",
+        "url": "https://www.yna.co.kr/view/AKR20261203197700099",
+        "date": "12.03 22:51",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "UAE, 수단 내전 중재 '쿼드' 전격 탈퇴…\"평화 해법 이견\"",
-        "url": "https://www.yna.co.kr/view/AKR20261202176400079",
-        "date": "12.02 18:29",
+        "title": "트럼프, 국방장관 교체설 일축…\"업무 수행에 매우 만족\"",
+        "url": "https://www.yna.co.kr/view/AKR20261203197500071",
+        "date": "12.03 22:50",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[영상] 中유학생 도쿄 전철역 살인에…'의인 이수현' 25년 만에 재조명",
-        "url": "https://www.yna.co.kr/view/AKR20261202177300704",
-        "date": "12.02 18:27",
+        "title": "사우디 수도 심장부에 후티 미사일 잔해 충돌…4명 부상(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261203173251079",
+        "date": "12.03 22:04",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[쇼츠] 주하이로 '헤쳐모여'…中에어쇼 앞두고 주력 공중자산 속속 도착",
-        "url": "https://www.yna.co.kr/view/AKR20261202174300704",
-        "date": "12.02 18:02",
+        "title": "후티와 분쟁중인 사우디서 시리아군 장교들 사망…\"훈련 중 사고\"",
+        "url": "https://www.yna.co.kr/view/AKR20261203195200079",
+        "date": "12.03 21:45",
         "source": "",
         "title_en": null,
         "tags": []
@@ -420,6 +420,24 @@
     "note": "The Poultry Site · 한글 번역",
     "channel": "world",
     "items": [
+      {
+        "title": "WOAH는 조류독감 사례가 증가하는 가운데 더욱 엄격한 감시를 촉구합니다.",
+        "url": "https://www.thepoultrysite.com/news/2026/12/woah-urges-tighter-surveillance-amid-rising-bird-flu-cases",
+        "date": "12.03 09:00",
+        "source": "",
+        "title_en": "WOAH urges tighter surveillance amid rising bird flu cases",
+        "tags": [
+          "질병"
+        ]
+      },
+      {
+        "title": "JBS, 오만 다중 단백질 합작 투자 완료",
+        "url": "https://www.thepoultrysite.com/news/2026/12/jbs-completes-oman-multiprotein-joint-venture",
+        "date": "12.03 09:00",
+        "source": "",
+        "title_en": "JBS completes Oman multiprotein joint venture",
+        "tags": []
+      },
       {
         "title": "가금류 노동력 부족: 숙련된 직원을 찾기가 더 어려운 이유와 생산자가 할 수 있는 일",
         "url": "https://www.thepoultrysite.com/news/2026/12/poultry-labor-shortage-skilled-staff",
@@ -442,22 +460,6 @@
         "date": "12.02 09:00",
         "source": "",
         "title_en": "Philippines keeps 2026 chicken production forecast steady",
-        "tags": []
-      },
-      {
-        "title": "EFFAB는 균형 잡힌 EU 가금류 복지 규칙을 촉구합니다.",
-        "url": "https://www.thepoultrysite.com/news/2026/12/effab-urges-balanced-eu-poultry-welfare-rules",
-        "date": "12.02 09:00",
-        "source": "",
-        "title_en": "EFFAB urges balanced EU poultry welfare rules",
-        "tags": []
-      },
-      {
-        "title": "NCC, 의회에 연말 이전에 농업 법안 통과 촉구",
-        "url": "https://www.thepoultrysite.com/news/2026/12/ncc-urges-congress-to-pass-farm-bill-before-year-end",
-        "date": "12.02 09:00",
-        "source": "",
-        "title_en": "NCC urges Congress to pass farm bill before year end",
         "tags": []
       }
     ]
