@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-04 08:59 KST",
+  "collected_at": "2026-12-04 22:24 KST",
   "source_url": "https://www.ekapepia.com/v3/price/livestock/egg/producer/nation.do",
   "stale": false,
   "stale_fields": [],
@@ -7,10 +7,15 @@
     "label": "계란 산지가격",
     "region": "전국",
     "grade": "특란(XL)",
-    "latest_date": "2026-12-03",
-    "latest_per_10": 1653,
-    "latest_per_30": 4959,
+    "latest_date": "2026-12-04",
+    "latest_per_10": 1652,
+    "latest_per_30": 4955,
     "rows": [
+      {
+        "date": "2026-12-04",
+        "per_10": 1652,
+        "per_30": 4955
+      },
       {
         "date": "2026-12-03",
         "per_10": 1653,
