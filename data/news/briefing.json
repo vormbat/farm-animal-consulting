@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-04 19:30 KST",
+  "collected_at": "2026-12-05 05:15 KST",
   "source_url": "https://www.chuksannews.co.kr/news/section_list_all.html?sec_no=2",
   "stale": false,
   "stale_fields": [],
@@ -217,6 +217,30 @@
     "channel": "economy",
     "items": [
       {
+        "title": "박홍근 기획처 장관 \"미래대응기금은 '적금 통장'이자 '재정 댐'…빚 갚으며 적극 투자\"",
+        "url": "https://view.asiae.co.kr/article/2026120421110325845",
+        "date": "12.04 21:11",
+        "source": "",
+        "title_en": null,
+        "tags": []
+      },
+      {
+        "title": "OECD, 올해 한국 성장률 전망치 3.8%·내년 3.1%로 상향…잠재성장률도 2%대 반등 전망",
+        "url": "https://view.asiae.co.kr/article/2026120420584016925",
+        "date": "12.04 20:58",
+        "source": "",
+        "title_en": null,
+        "tags": []
+      },
+      {
+        "title": "하나생명 남궁원·하나저축은행 양동원 대표 연임",
+        "url": "https://view.asiae.co.kr/article/2026120420382207998",
+        "date": "12.04 20:38",
+        "source": "",
+        "title_en": null,
+        "tags": []
+      },
+      {
         "title": "국책은행 산업은행도 해킹 정황…퇴직연금·뱅킹 정보 유출 가능성(상보)",
         "url": "https://view.asiae.co.kr/article/2026120418214802495",
         "date": "12.04 18:21",
@@ -228,30 +252,6 @@
         "title": "[속보]국책은행 산업은행도 뚫렸다…퇴직연금·뱅킹 시스템 해킹 정황",
         "url": "https://view.asiae.co.kr/article/2026120418005046843",
         "date": "12.04 18:00",
-        "source": "",
-        "title_en": null,
-        "tags": []
-      },
-      {
-        "title": "정진완 우리은행장 '대통령 표창' 수상…\"실물경제 성장에 기여할 것\"",
-        "url": "https://view.asiae.co.kr/article/2026120416484022812",
-        "date": "12.04 16:48",
-        "source": "",
-        "title_en": null,
-        "tags": []
-      },
-      {
-        "title": "이호성 하나은행장 '은탑산업훈장' 수훈…수출금융 공로 인정받아",
-        "url": "https://view.asiae.co.kr/article/2026120416310882391",
-        "date": "12.04 16:31",
-        "source": "",
-        "title_en": null,
-        "tags": []
-      },
-      {
-        "title": "세계 1위 AI 기업이 어쩌다…직원 이탈 막으려 특별 보상",
-        "url": "https://view.asiae.co.kr/article/2026120415381582013",
-        "date": "12.04 16:13",
         "source": "",
         "title_en": null,
         "tags": []
@@ -268,41 +268,41 @@
     "channel": "society",
     "items": [
       {
-        "title": "강경화 대사 \"북미대화 가능성 여전…美, 안보라인 개편에 기대\"(종합)",
-        "url": "https://www.yna.co.kr/view/AKR20261204157851504",
-        "date": "12.04 18:52",
+        "title": "'선거용품 입찰비리' 구속영장 기각…선관위특검 수사 난항(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261204178652004",
+        "date": "12.05 00:21",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "김규하 합참의장 후보자, 재산 9억3천만원 신고",
-        "url": "https://www.yna.co.kr/view/AKR20261204162500001",
-        "date": "12.04 18:46",
+        "title": "'선거용품 입찰비리' 업체 대표 3명 구속영장 기각",
+        "url": "https://www.yna.co.kr/view/AKR20261204178651004",
+        "date": "12.05 00:01",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "李대통령, 내란특수본 방문…\"누구도 내란 꿈꿀 수 없도록 수사\"",
-        "url": "https://www.yna.co.kr/view/AKR20261204163100001",
-        "date": "12.04 18:38",
+        "title": "[속보] '선거용품 입찰비리' 업체 대표 3명 구속영장 기각",
+        "url": "https://www.yna.co.kr/view/AKR20261204178600004",
+        "date": "12.04 23:58",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "한준호 학력·이력논란 청문 쟁점화…\"여의도 전청조\" vs \"착오\"(종합2보)",
-        "url": "https://www.yna.co.kr/view/AKR20261204063452001",
-        "date": "12.04 18:29",
+        "title": "대미외교 재정비하나…강경화 주미대사 교체 가능성 거론",
+        "url": "https://www.yna.co.kr/view/AKR20261204177000001",
+        "date": "12.04 23:08",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "강경화 주미대사 \"북미대화 가능성 여전히 있어…美와 긴밀공조\"",
-        "url": "https://www.yna.co.kr/view/AKR20261204157800504",
-        "date": "12.04 17:54",
+        "title": "張 \"당게 셧다운, 韓대표측 지시 확인\" 韓 \"디도스 점검을 호도\"(종합2보)",
+        "url": "https://www.yna.co.kr/view/AKR20261204154452001",
+        "date": "12.04 22:21",
         "source": "",
         "title_en": null,
         "tags": []
@@ -319,41 +319,41 @@
     "channel": "society",
     "items": [
       {
-        "title": "전국 법원장도 \"재판독립 침해하는 부당한 탄핵에 단호히 반대\"(종합)",
-        "url": "https://www.yna.co.kr/view/AKR20261204164351004",
-        "date": "12.04 19:04",
+        "title": "'선거용품 입찰비리' 구속영장 기각…선관위특검 수사 난항(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261204178652004",
+        "date": "12.05 00:21",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "尹 '평양 무인기' 2심서 소수의견 눈길…\"일반이적은 이중기소\"",
-        "url": "https://www.yna.co.kr/view/AKR20261204163900004",
-        "date": "12.04 18:50",
+        "title": "\"오늘 좀 멀쩡한 듯해서…\" 연말 음주단속 90분만에 9건 적발",
+        "url": "https://www.yna.co.kr/view/AKR20261204178300004",
+        "date": "12.05 00:03",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[전문] 전국법원장회의 '대법원장 탄핵 반대' 공동 입장",
-        "url": "https://www.yna.co.kr/view/AKR20261204164900004",
-        "date": "12.04 18:46",
+        "title": "'선거용품 입찰비리' 업체 대표 3명 구속영장 기각",
+        "url": "https://www.yna.co.kr/view/AKR20261204178651004",
+        "date": "12.05 00:01",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[2보] 전국 법원장 \"재판 독립 침해하는 부당한 탄핵 반대\" 공동입장",
-        "url": "https://www.yna.co.kr/view/AKR20261204164300004",
-        "date": "12.04 18:41",
+        "title": "[속보] '선거용품 입찰비리' 업체 대표 3명 구속영장 기각",
+        "url": "https://www.yna.co.kr/view/AKR20261204178600004",
+        "date": "12.04 23:58",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "공소청, '제자 성폭행' 남경주 1심 징역 1년 6개월에 항소",
-        "url": "https://www.yna.co.kr/view/AKR20261204163300004",
-        "date": "12.04 18:34",
+        "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
+        "url": "https://www.yna.co.kr/view/AKR20261204175200054",
+        "date": "12.04 22:33",
         "source": "",
         "title_en": null,
         "tags": []
@@ -370,41 +370,41 @@
     "channel": "world",
     "items": [
       {
-        "title": "마크롱·버넘 비밀대화?…러 \"핵전쟁 계획\", 영프 \"가짜뉴스\"",
-        "url": "https://www.yna.co.kr/view/AKR20261204166200085",
-        "date": "12.04 19:07",
+        "title": "'200조원 부자' 버핏의 마지막 길…조촐한 가족장으로 영면",
+        "url": "https://www.yna.co.kr/view/AKR20261205005800072",
+        "date": "12.05 05:06",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "인도서 또 '가짜 술' 마시고 최소 25명 사망·36명 입원",
-        "url": "https://www.yna.co.kr/view/AKR20261204165600084",
-        "date": "12.04 19:02",
+        "title": "1.5조달러 국방비 절실한 트럼프…레이건 내세워 공화결집 호소",
+        "url": "https://www.yna.co.kr/view/AKR20261205005000071",
+        "date": "12.05 05:03",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "OECD, 세계 경제성장률 올해 3.2％→내년 3.3％ 회복 전망",
-        "url": "https://www.yna.co.kr/view/AKR20261204006200082",
-        "date": "12.04 19:00",
+        "title": "엔비디아, 분기보고서 제출 마감시한 넘길듯…주가 7%대 급락",
+        "url": "https://www.yna.co.kr/view/AKR20261205005600091",
+        "date": "12.05 05:00",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "유럽 13개국 \"AI기업이 창작자에 보상토록 EU 저작권법 손봐야\"",
-        "url": "https://www.yna.co.kr/view/AKR20261204164700098",
-        "date": "12.04 18:53",
+        "title": "美, '中핵심광물 금지' 방산업체엔 예외…대체공급망 확보 난항",
+        "url": "https://www.yna.co.kr/view/AKR20261205005400071",
+        "date": "12.05 04:54",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "독일, 키이우 대사관 앞 드론 떨어지자 방공망 지원",
-        "url": "https://www.yna.co.kr/view/AKR20261204163800082",
-        "date": "12.04 18:42",
+        "title": "트럼프에 등돌린 볼턴 前안보보좌관, 불법 기밀보유 징역 6개월",
+        "url": "https://www.yna.co.kr/view/AKR20261205004900071",
+        "date": "12.05 04:45",
         "source": "",
         "title_en": null,
         "tags": []
