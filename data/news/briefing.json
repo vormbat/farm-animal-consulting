@@ -1,8 +1,10 @@
 {
-  "collected_at": "2026-12-05 11:45 KST",
+  "collected_at": "2026-12-05 20:28 KST",
   "source_url": "https://www.chuksannews.co.kr/news/section_list_all.html?sec_no=2",
-  "stale": false,
-  "stale_fields": [],
+  "stale": true,
+  "stale_fields": [
+    "chuksan"
+  ],
   "chuksan": {
     "id": "chuksan",
     "name": "축산신문",
@@ -217,41 +219,41 @@
     "channel": "economy",
     "items": [
       {
-        "title": "AI·양자컴퓨터 보안 위협에 비트코인 5만달러 붕괴…2년 4개월 만",
-        "url": "https://view.asiae.co.kr/article/2026120509244416269",
-        "date": "12.05 09:24",
+        "title": "내년부터 참다랑어 어획 한도 28% 확대…대형어 75.8% 늘어",
+        "url": "https://view.asiae.co.kr/article/2026120520105974489",
+        "date": "12.05 20:11",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "박홍근 기획처 장관 \"미래대응기금은 '적금 통장'이자 '재정 댐'…빚 갚으며 적극 투자\"",
-        "url": "https://view.asiae.co.kr/article/2026120421110325845",
-        "date": "12.04 21:11",
+        "title": "약국도 다 털어간다…인공눈물·여드름약 싹쓸이, 외국인 소비 190% 폭증",
+        "url": "https://view.asiae.co.kr/article/2026120515300921770",
+        "date": "12.05 15:32",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "OECD, 올해 한국 성장률 전망치 3.8%·내년 3.1%로 상향…잠재성장률도 2%대 반등 전망",
-        "url": "https://view.asiae.co.kr/article/2026120420584016925",
-        "date": "12.04 20:58",
+        "title": "\"무주택자, 내년 기회 잡아라…10억~15억대 '황금 매물' 쏟아진다\"",
+        "url": "https://view.asiae.co.kr/article/2026120515215111490",
+        "date": "12.05 15:25",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "하나생명 남궁원·하나저축은행 양동원 대표 연임",
-        "url": "https://view.asiae.co.kr/article/2026120420382207998",
-        "date": "12.04 20:38",
+        "title": "\"너무 예뻐, 대신 사다 주세요 제발\"…스벅 헬로키티 굿즈 인기 '대폭발'",
+        "url": "https://view.asiae.co.kr/article/2026120515061802678",
+        "date": "12.05 15:09",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "국책은행 산업은행도 해킹 정황…퇴직연금·뱅킹 정보 유출 가능성(상보)",
-        "url": "https://view.asiae.co.kr/article/2026120418214802495",
-        "date": "12.04 18:21",
+        "title": "\"1년 새 종부세 10배 올랐다\"…고지서 받고 놀란 납세자들",
+        "url": "https://view.asiae.co.kr/article/2026120514275072023",
+        "date": "12.05 14:42",
         "source": "",
         "title_en": null,
         "tags": []
@@ -268,41 +270,41 @@
     "channel": "society",
     "items": [
       {
-        "title": "국힘 \"與, 曺탄핵 기각시 전원 의원직 사퇴·당해산 약속해야\"",
-        "url": "https://www.yna.co.kr/view/AKR20261205027500001",
-        "date": "12.05 11:09",
+        "title": "與김영진 \"유시민 말은 수명끝난 이월상품…이제 그만할 때\"",
+        "url": "https://www.yna.co.kr/view/AKR20261205050400001",
+        "date": "12.05 19:57",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "與, 전국법원장회의 성명에 \"사법 독립 명분으로 조희대 비호\"",
-        "url": "https://www.yna.co.kr/view/AKR20261205027700001",
-        "date": "12.05 10:55",
+        "title": "張 \"曺탄핵, 개가 주인을 무는 짓\"…국힘, 경북 영주서 규탄대회(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261205033551001",
+        "date": "12.05 19:49",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[부고] 김교흥(더불어민주당 국회의원)씨 빙부상",
-        "url": "https://www.yna.co.kr/view/AKR20261205028000001",
-        "date": "12.05 10:47",
+        "title": "李대통령 \"사욕을 가치로 포장…극좌·극우선동 사익 연합 심각\"(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261205027651001",
+        "date": "12.05 19:33",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "李대통령 \"사욕을 가치로 포장…극좌·극우선동 사익 연합 심각\"",
-        "url": "https://www.yna.co.kr/view/AKR20261205027600001",
-        "date": "12.05 10:46",
+        "title": "한동훈, 張과 같은날 TK 찾아 \"대충하면 與 못이긴다…합쳐야\"",
+        "url": "https://www.yna.co.kr/view/AKR20261205046500001",
+        "date": "12.05 18:21",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "'원광보건대 학력 누락' 한준호, 중수청에 고발당해",
-        "url": "https://www.yna.co.kr/view/AKR20261205025900004",
-        "date": "12.05 10:02",
+        "title": "野 \"韓 학력세탁 고발\"…'연대 출신' 與의원 \"동문 자랑스럽다\"(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261205030151001",
+        "date": "12.05 17:32",
         "source": "",
         "title_en": null,
         "tags": []
@@ -319,41 +321,41 @@
     "channel": "society",
     "items": [
       {
-        "title": "거제 캠핑장서 SUV가 어린이들 치어 1명 사망·2명 부상(종합)",
-        "url": "https://www.yna.co.kr/view/AKR20261205028551057",
-        "date": "12.05 11:25",
+        "title": "울산 서부·동부에 강풍주의보…울산 앞바다 등 3곳 풍랑주의보",
+        "url": "https://www.yna.co.kr/view/AKR20261205050600527",
+        "date": "12.05 20:05",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "부산 도시철도 객실에 라이터로 방화 시도…20대 남성 검거",
-        "url": "https://www.yna.co.kr/view/AKR20261205029200051",
-        "date": "12.05 11:16",
+        "title": "[날씨] 전국 흐리고 강한 빗줄기에 천둥·번개…수도권 20∼60㎜",
+        "url": "https://www.yna.co.kr/view/AKR20261205044900004",
+        "date": "12.05 20:00",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "노동장관, '첫 단체협약' 리노공업 방문 \"일터 민주주의 출발점\"",
-        "url": "https://www.yna.co.kr/view/AKR20261205028900530",
-        "date": "12.05 11:11",
+        "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
+        "url": "https://www.yna.co.kr/view/AKR20261205049800030",
+        "date": "12.05 19:29",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "국힘 \"與, 曺탄핵 기각시 전원 의원직 사퇴·당해산 약속해야\"",
-        "url": "https://www.yna.co.kr/view/AKR20261205027500001",
-        "date": "12.05 11:09",
+        "title": "부산 서부 등 3곳 강풍주의보",
+        "url": "https://www.yna.co.kr/view/AKR20261205049500527",
+        "date": "12.05 19:21",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "경남 산청군 주택서 화재…60대 거주자 사망",
-        "url": "https://www.yna.co.kr/view/AKR20261205029100057",
-        "date": "12.05 11:08",
+        "title": "거제 앞바다·경남 남해안에 풍랑주의보",
+        "url": "https://www.yna.co.kr/view/AKR20261205049400527",
+        "date": "12.05 19:21",
         "source": "",
         "title_en": null,
         "tags": []
@@ -370,41 +372,41 @@
     "channel": "world",
     "items": [
       {
-        "title": "美텍사스서 또 ICE 총격…한낮 쇼핑센터 발포로 남성 1명 중상",
-        "url": "https://www.yna.co.kr/view/AKR20261205029600075",
-        "date": "12.05 11:39",
+        "title": "\"오만만 UAE 앞바다서 유조선 잇단 피격\"",
+        "url": "https://www.yna.co.kr/view/AKR20261205050100099",
+        "date": "12.05 19:39",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "'황 리스크'에 출렁…AI주 급락에도 S&P 500 주간 보합",
-        "url": "https://www.yna.co.kr/view/AKR20261205028700009",
-        "date": "12.05 11:16",
+        "title": "국내 연안 참다랑어 어획량 늘린다…대형어 쿼터 75.8% 확대",
+        "url": "https://www.yna.co.kr/view/AKR20261204169900051",
+        "date": "12.05 19:27",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "테슬라, 中서 주행보조 업그레이드…\"여전히 운전자 감독 필요\"",
-        "url": "https://www.yna.co.kr/view/AKR20261205028100089",
-        "date": "12.05 10:55",
+        "title": "파키스탄 무장단체, 광산 공격 5명 사망…20여명 붙잡고 인질극(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261205041251084",
+        "date": "12.05 19:22",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "'장기·경력'서 '일 경험·포용'으로…변화하는 코이카 해외봉사",
-        "url": "https://www.yna.co.kr/view/AKR20261205025700371",
-        "date": "12.05 10:49",
+        "title": "\"이란, 미국과 협상 교착에 영국에 중재 요청\"",
+        "url": "https://www.yna.co.kr/view/AKR20261205047400085",
+        "date": "12.05 18:24",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "美 F-16 추락한 호르무즈 해협선 미·이란 '조용한 전투'",
-        "url": "https://www.yna.co.kr/view/AKR20261205027200009",
-        "date": "12.05 10:48",
+        "title": "호르무즈서 美 전투기 추락…\"격추\"·\"오인사격\" 엇갈려(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261205027251009",
+        "date": "12.05 17:37",
         "source": "",
         "title_en": null,
         "tags": []
