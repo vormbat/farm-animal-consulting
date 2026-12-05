@@ -1,10 +1,8 @@
 {
-  "collected_at": "2026-12-05 20:28 KST",
+  "collected_at": "2026-12-06 04:48 KST",
   "source_url": "https://www.chuksannews.co.kr/news/section_list_all.html?sec_no=2",
-  "stale": true,
-  "stale_fields": [
-    "chuksan"
-  ],
+  "stale": false,
+  "stale_fields": [],
   "chuksan": {
     "id": "chuksan",
     "name": "축산신문",
@@ -15,41 +13,41 @@
     "channel": "livestock",
     "items": [
       {
-        "title": "농어촌 기본소득 시범사업 36개 군으로 확대",
-        "url": "https://www.chuksannews.co.kr/news/article.html?no=274981",
-        "date": "12.04 13:32",
+        "title": "야미푸드 이천공장, 식품안전경영시스템 국제 인증 획득",
+        "url": "https://www.chuksannews.co.kr/news/article.html?no=274986",
+        "date": "12.05 17:33",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "축산환경 협업 우수사례 6건 선정·시상",
-        "url": "https://www.chuksannews.co.kr/news/article.html?no=274980",
-        "date": "12.04 13:31",
+        "title": "녹십자수의약품, 양돈·양계 세균성질병 치료제 '레스틸바50산' 출시",
+        "url": "https://www.chuksannews.co.kr/news/article.html?no=274985",
+        "date": "12.05 17:24",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "변화하는 돼지, 진화하는 영양 솔루션 탑재",
-        "url": "https://www.chuksannews.co.kr/news/article.html?no=274979",
-        "date": "12.04 11:47",
+        "title": "인공지능(AI) 항원 등 미래 동물백신 개발 방향 제시",
+        "url": "https://www.chuksannews.co.kr/news/article.html?no=274984",
+        "date": "12.05 17:07",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "디허스코리아, 경북 북부권 물류 서비스 강화 나서",
-        "url": "https://www.chuksannews.co.kr/news/article.html?no=274978",
-        "date": "12.04 11:45",
+        "title": "세바, 튀르키예 동물백신 기업 ‘돌벳’ 인수",
+        "url": "https://www.chuksannews.co.kr/news/article.html?no=274983",
+        "date": "12.05 16:36",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "디허스코리아, 양돈 선진국 사양관리 기술 교류 나서",
-        "url": "https://www.chuksannews.co.kr/news/article.html?no=274977",
-        "date": "12.04 11:44",
+        "title": "['주목 이 제품']‘노피카 푸어온액’·‘뉴렐-20’",
+        "url": "https://www.chuksannews.co.kr/news/article.html?no=274982",
+        "date": "12.05 16:10",
         "source": "",
         "title_en": null,
         "tags": []
@@ -219,6 +217,14 @@
     "channel": "economy",
     "items": [
       {
+        "title": "'투자의 귀재' 버핏도 손실 본 적 있었다…그의 매도 기준은?",
+        "url": "https://view.asiae.co.kr/article/2026120520580090077",
+        "date": "12.05 21:02",
+        "source": "",
+        "title_en": null,
+        "tags": []
+      },
+      {
         "title": "내년부터 참다랑어 어획 한도 28% 확대…대형어 75.8% 늘어",
         "url": "https://view.asiae.co.kr/article/2026120520105974489",
         "date": "12.05 20:11",
@@ -249,14 +255,6 @@
         "source": "",
         "title_en": null,
         "tags": []
-      },
-      {
-        "title": "\"1년 새 종부세 10배 올랐다\"…고지서 받고 놀란 납세자들",
-        "url": "https://view.asiae.co.kr/article/2026120514275072023",
-        "date": "12.05 14:42",
-        "source": "",
-        "title_en": null,
-        "tags": []
       }
     ]
   },
@@ -269,6 +267,14 @@
     "note": "yna.co.kr · 정치",
     "channel": "society",
     "items": [
+      {
+        "title": "野 \"韓 학력세탁 고발\"…'연대 출신' 與의원 \"동문 자랑스럽다\"(종합2보)",
+        "url": "https://www.yna.co.kr/view/AKR20261205030152001",
+        "date": "12.05 20:26",
+        "source": "",
+        "title_en": null,
+        "tags": []
+      },
       {
         "title": "與김영진 \"유시민 말은 수명끝난 이월상품…이제 그만할 때\"",
         "url": "https://www.yna.co.kr/view/AKR20261205050400001",
@@ -300,14 +306,6 @@
         "source": "",
         "title_en": null,
         "tags": []
-      },
-      {
-        "title": "野 \"韓 학력세탁 고발\"…'연대 출신' 與의원 \"동문 자랑스럽다\"(종합)",
-        "url": "https://www.yna.co.kr/view/AKR20261205030151001",
-        "date": "12.05 17:32",
-        "source": "",
-        "title_en": null,
-        "tags": []
       }
     ]
   },
@@ -321,41 +319,41 @@
     "channel": "society",
     "items": [
       {
-        "title": "울산 서부·동부에 강풍주의보…울산 앞바다 등 3곳 풍랑주의보",
-        "url": "https://www.yna.co.kr/view/AKR20261205050600527",
-        "date": "12.05 20:05",
+        "title": "경북 경주중북부에 호우주의보 해제",
+        "url": "https://www.yna.co.kr/view/AKR20261206001600527",
+        "date": "12.06 02:25",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[날씨] 전국 흐리고 강한 빗줄기에 천둥·번개…수도권 20∼60㎜",
-        "url": "https://www.yna.co.kr/view/AKR20261205044900004",
-        "date": "12.05 20:00",
+        "title": "경북 울릉도·독도에 호우주의보 해제",
+        "url": "https://www.yna.co.kr/view/AKR20261206001400527",
+        "date": "12.06 02:04",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
-        "url": "https://www.yna.co.kr/view/AKR20261205049800030",
-        "date": "12.05 19:29",
+        "title": "전북 장수에 호우주의보 해제",
+        "url": "https://www.yna.co.kr/view/AKR20261206000700527",
+        "date": "12.06 01:01",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "부산 서부 등 3곳 강풍주의보",
-        "url": "https://www.yna.co.kr/view/AKR20261205049500527",
-        "date": "12.05 19:21",
+        "title": "거창남부 등 경남 3곳 호우주의보 해제",
+        "url": "https://www.yna.co.kr/view/AKR20261206000600527",
+        "date": "12.06 01:01",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "거제 앞바다·경남 남해안에 풍랑주의보",
-        "url": "https://www.yna.co.kr/view/AKR20261205049400527",
-        "date": "12.05 19:21",
+        "title": "전북 무주에 6일 0시 호우주의보 해제…장수에 호우주의보 유지",
+        "url": "https://www.yna.co.kr/view/AKR20261206000200527",
+        "date": "12.06 00:17",
         "source": "",
         "title_en": null,
         "tags": []
@@ -372,41 +370,41 @@
     "channel": "world",
     "items": [
       {
-        "title": "\"오만만 UAE 앞바다서 유조선 잇단 피격\"",
-        "url": "https://www.yna.co.kr/view/AKR20261205050100099",
-        "date": "12.05 19:39",
+        "title": "미군, '군기지 난사범' 니달 하산 총살형집행…81년만에 처음",
+        "url": "https://www.yna.co.kr/view/AKR20261206002200091",
+        "date": "12.06 04:24",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "국내 연안 참다랑어 어획량 늘린다…대형어 쿼터 75.8% 확대",
-        "url": "https://www.yna.co.kr/view/AKR20261204169900051",
-        "date": "12.05 19:27",
+        "title": "비트코인 4만달러선까지 급락…양자 공포에 한달만에 반토막",
+        "url": "https://www.yna.co.kr/view/AKR20261206002000091",
+        "date": "12.06 03:46",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "파키스탄 무장단체, 광산 공격 5명 사망…20여명 붙잡고 인질극(종합)",
-        "url": "https://www.yna.co.kr/view/AKR20261205041251084",
-        "date": "12.05 19:22",
+        "title": "트럼프 연계 기업들, 美의회 조사에 '행정특권' 방패막이 검토",
+        "url": "https://www.yna.co.kr/view/AKR20261206001700071",
+        "date": "12.06 02:54",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "\"이란, 미국과 협상 교착에 영국에 중재 요청\"",
-        "url": "https://www.yna.co.kr/view/AKR20261205047400085",
-        "date": "12.05 18:24",
+        "title": "MI6 국장 \"AI 악용될 위험 실재…광범위한 사이버 혼란 온다\"(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261206000351085",
+        "date": "12.06 02:34",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "호르무즈서 美 전투기 추락…\"격추\"·\"오인사격\" 엇갈려(종합)",
-        "url": "https://www.yna.co.kr/view/AKR20261205027251009",
-        "date": "12.05 17:37",
+        "title": "베네수 마차도 차량 행렬에 돌·병 투척…귀국 후 첫 신변 위협",
+        "url": "https://www.yna.co.kr/view/AKR20261206001500087",
+        "date": "12.06 02:33",
         "source": "",
         "title_en": null,
         "tags": []
