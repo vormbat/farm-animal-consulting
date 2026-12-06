@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-06 11:01 KST",
+  "collected_at": "2026-12-06 20:19 KST",
   "source_url": "https://www.chuksannews.co.kr/news/section_list_all.html?sec_no=2",
   "stale": false,
   "stale_fields": [],
@@ -166,6 +166,14 @@
     "channel": "policy",
     "items": [
       {
+        "title": "농식품부, 겨울철 호우·우박 등 피해 및 대비상황 긴급점검 추진",
+        "url": "https://www.mafra.go.kr/bbs/home/792/582510/artclView.do",
+        "date": "12.06 16:10",
+        "source": "",
+        "title_en": null,
+        "tags": []
+      },
+      {
         "title": "농식품부 차관, 충북 찾아 겨울철 가축전염병 대응상황 점검",
         "url": "https://www.mafra.go.kr/bbs/home/792/582501/artclView.do",
         "date": "12.04 09:14",
@@ -196,14 +204,6 @@
         "source": "",
         "title_en": null,
         "tags": []
-      },
-      {
-        "title": "농림축산식품부 장관, 공공거점동물병원 현장 방문",
-        "url": "https://www.mafra.go.kr/bbs/home/792/582488/artclView.do",
-        "date": "12.03 08:48",
-        "source": "",
-        "title_en": null,
-        "tags": []
       }
     ]
   },
@@ -217,41 +217,41 @@
     "channel": "economy",
     "items": [
       {
-        "title": "신한금융, '부장 닮은' AI 에이전트 개발…진옥동 \"리더경험 후배에게 전수돼야\"",
-        "url": "https://view.asiae.co.kr/article/2026120610441197009",
-        "date": "12.06 10:44",
+        "title": "박홍근 \"오래된 관행이 정당한 것은 아냐\"…국회 예산심사 관행 비판",
+        "url": "https://view.asiae.co.kr/article/2026120617272024037",
+        "date": "12.06 17:27",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "\"사토시 지갑에서 50개가 이동했다\" 루머에 '발칵'…6000만원 붕괴된 비트코인",
-        "url": "https://view.asiae.co.kr/article/2026120610392279918",
-        "date": "12.06 10:41",
+        "title": "고물가엔 주식·채권 같이 움직인다고?…내 퇴직연금 지킬 ETF 4총사는[주末머니]",
+        "url": "https://view.asiae.co.kr/article/2026120316073038916",
+        "date": "12.06 16:38",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "농협금융, 올해 소상공인에 2조3725억원 보증부대출 공급",
-        "url": "https://view.asiae.co.kr/article/2026120610320774599",
-        "date": "12.06 10:32",
+        "title": "대출 문의했더니 불법사금융 전화 121통…금감원, 대부중개사이트 합동점검",
+        "url": "https://view.asiae.co.kr/article/2026120609150659714",
+        "date": "12.06 12:00",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "기준금리 인상에 銀정기예금 금리 줄인상…연 4%대도",
-        "url": "https://view.asiae.co.kr/article/2026120610143141856",
-        "date": "12.06 10:14",
+        "title": "日 생보사 채권 투자전략 변화…국내 시사점은",
+        "url": "https://view.asiae.co.kr/article/2026120416254268131",
+        "date": "12.06 12:00",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[이슈인터뷰]712명 중 5명…우리은행 생산적 금융 '최정예 요원'을 만나다",
-        "url": "https://view.asiae.co.kr/article/2026120414005899821",
-        "date": "12.06 10:00",
+        "title": "국민 아이디어로 건설 추락사고 막는다…공모전 수상작 16점 선정",
+        "url": "https://view.asiae.co.kr/article/2026120611162128999",
+        "date": "12.06 11:16",
         "source": "",
         "title_en": null,
         "tags": []
@@ -268,41 +268,41 @@
     "channel": "society",
     "items": [
       {
-        "title": "[속보] 정청래 \"위헌·범법정당 만든 게 누군가…'반분신' 먹구름 해소해야\"",
-        "url": "https://www.yna.co.kr/view/AKR20261206021100001",
-        "date": "12.06 10:54",
+        "title": "강금실 \"국가보안법 폐지, 안보 지형상 현명한 선택 아냐\"",
+        "url": "https://www.yna.co.kr/view/AKR20261206045000001",
+        "date": "12.06 18:56",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "군수 후보가 돈봉투 거절하자 700만원 두고 간 50대 집행유예",
-        "url": "https://www.yna.co.kr/view/AKR20261204061800051",
-        "date": "12.06 09:00",
+        "title": "'靑 관저 입주' 李대통령 \"직주일치로 일할 시간 확보\"(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261206032451001",
+        "date": "12.06 18:22",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[팩트체크] 자동차 사고 당해도 이제 합의금 없다?…달라진 보상 기준은",
-        "url": "https://www.yna.co.kr/view/AKR20261202171800518",
-        "date": "12.06 08:00",
+        "title": "與, 한준호 학력논란에 \"오세훈도 편입\"…吳측 \"물타기 말라\"(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261206032551001",
+        "date": "12.06 16:56",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[전국레이더] 6·3 지선 관련 단체장 49명 법정행…지방권력 희비교차",
-        "url": "https://www.yna.co.kr/view/AKR20261204168900064",
-        "date": "12.06 07:00",
+        "title": "한미의원연맹, 12일 방미…경제·안보 현안 점검",
+        "url": "https://www.yna.co.kr/view/AKR20261206038200001",
+        "date": "12.06 16:33",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "'정원오 캉쿤의혹' 김재섭 불기소결정서…\"대부분 사실 부합\"",
-        "url": "https://www.yna.co.kr/view/AKR20261205037800004",
-        "date": "12.06 07:00",
+        "title": "강원도의회 국민의힘 \"사업 중단 확약 요구와 예산 조정은 별개\"",
+        "url": "https://www.yna.co.kr/view/AKR20261206038000062",
+        "date": "12.06 16:20",
         "source": "",
         "title_en": null,
         "tags": []
@@ -319,41 +319,41 @@
     "channel": "society",
     "items": [
       {
-        "title": "[인천소식] 도화대교 부분 철거…주안·석정 연결로 조성",
-        "url": "https://www.yna.co.kr/view/AKR20261206021500065",
-        "date": "12.06 10:55",
+        "title": "[날씨] 월요일 전국 흐리고 비…강원 산지엔 눈 오는 곳도",
+        "url": "https://www.yna.co.kr/view/AKR20261206043300004",
+        "date": "12.06 20:00",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "정선서 실종된 20대, 신고 13시간 만에 숨진 채 발견",
-        "url": "https://www.yna.co.kr/view/AKR20261206020700062",
-        "date": "12.06 10:47",
+        "title": "LG家 장녀부부, 미공개정보 주식의혹 무죄확정…공소청 상고 안해",
+        "url": "https://www.yna.co.kr/view/AKR20261206047800004",
+        "date": "12.06 19:46",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "사천 공공산후조리원 건립 본격 착수…내년 12월 준공",
-        "url": "https://www.yna.co.kr/view/AKR20261206020100052",
-        "date": "12.06 10:43",
+        "title": "청주서 중앙선 넘은 BMW, 차량 2대 들이받고 불…2명 부상",
+        "url": "https://www.yna.co.kr/view/AKR20261206046200064",
+        "date": "12.06 19:22",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "김건학, 범행 전 3차례 답사하고 건물 배치까지 파악…진술도 시작",
-        "url": "https://www.yna.co.kr/view/AKR20261206015500063",
-        "date": "12.06 10:33",
+        "title": "고교 'AI부정' 인증 게시글에 학교 \"허위\"…경찰은 \"수사 계속\"",
+        "url": "https://www.yna.co.kr/view/AKR20261206043400063",
+        "date": "12.06 18:09",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-        "url": "https://www.yna.co.kr/view/AKR20261206016700011",
-        "date": "12.06 10:30",
+        "title": "대구 금호강 가천잠수교 통행 제한 5시간여 만에 해제(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261206026551053",
+        "date": "12.06 18:03",
         "source": "",
         "title_en": null,
         "tags": []
@@ -370,41 +370,41 @@
     "channel": "world",
     "items": [
       {
-        "title": "네 번째 임기 앞둔 룰라 브라질 대통령 피부암 수술",
-        "url": "https://www.yna.co.kr/view/AKR20261206021400009",
-        "date": "12.06 10:57",
+        "title": "독일 첫 극우 주총리 눈앞…정보기관 견제 뿌리째 흔들",
+        "url": "https://www.yna.co.kr/view/AKR20261206045600082",
+        "date": "12.06 19:07",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "\"AI 상담원 답답했죠?\"…美캘리포니아, 인간 상담원 연결 의무화",
-        "url": "https://www.yna.co.kr/view/AKR20261206019500091",
-        "date": "12.06 10:42",
+        "title": "'유럽 밀착' 카니 캐나다 총리, 샤를마뉴상 수상자로 선정",
+        "url": "https://www.yna.co.kr/view/AKR20261206044800098",
+        "date": "12.06 18:37",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "프랑스 전통 연회 둘러싼 '극우 논란'…경찰·시위대 또 충돌",
-        "url": "https://www.yna.co.kr/view/AKR20261206014800009",
-        "date": "12.06 09:45",
+        "title": "'인종차별 논란' 한준호, 외신 통해 \"경솔한 표현 사과\"(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261206037251009",
+        "date": "12.06 18:16",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "레바논 정부·헤즈볼라 갈등…닷새간 시위에 군경 80여명 부상",
-        "url": "https://www.yna.co.kr/view/AKR20261206014300009",
-        "date": "12.06 09:09",
+        "title": "레바논 정부·헤즈볼라 갈등…닷새간 시위에 군경 80여명 부상(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261206014351009",
+        "date": "12.06 18:04",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "美보험사 CEO 살해범 \"진심으로 죄송…나는 결코 영웅 아냐\"",
-        "url": "https://www.yna.co.kr/view/AKR20261206012800009",
-        "date": "12.06 09:06",
+        "title": "이스라엘군 \"하마스 군사조직 수장 사비흐 공습으로 제거\"",
+        "url": "https://www.yna.co.kr/view/AKR20261206042100079",
+        "date": "12.06 17:46",
         "source": "",
         "title_en": null,
         "tags": []
