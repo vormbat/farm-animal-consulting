@@ -1,8 +1,10 @@
 {
-  "collected_at": "2026-12-09 18:18 KST",
+  "collected_at": "2026-12-10 11:18 KST",
   "source_url": "https://www.chuksannews.co.kr/news/section_list_all.html?sec_no=2",
-  "stale": false,
-  "stale_fields": [],
+  "stale": true,
+  "stale_fields": [
+    "policy"
+  ],
   "chuksan": {
     "id": "chuksan",
     "name": "축산신문",
@@ -13,41 +15,41 @@
     "channel": "livestock",
     "items": [
       {
-        "title": "['2026년 임시총회'] 한국양토양록농협",
-        "url": "https://www.chuksannews.co.kr/news/article.html?no=275088",
-        "date": "12.09 15:14",
+        "title": "양돈사료 품질 법적기준 충족했지만...",
+        "url": "https://www.chuksannews.co.kr/news/article.html?no=275097",
+        "date": "12.10 11:15",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "['2026년 임시총회'] 포항축협",
-        "url": "https://www.chuksannews.co.kr/news/article.html?no=275086",
-        "date": "12.09 15:11",
+        "title": "안성 양돈장 2곳서 구제역 추가 발생",
+        "url": "https://www.chuksannews.co.kr/news/article.html?no=275096",
+        "date": "12.10 10:46",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "['2026년 임시총회'] 청도축협",
-        "url": "https://www.chuksannews.co.kr/news/article.html?no=275085",
-        "date": "12.09 15:09",
+        "title": "YK건기·YK갤러리, ‘전국 사진 공모전’ 시상식 개최",
+        "url": "https://www.chuksannews.co.kr/news/article.html?no=275095",
+        "date": "12.10 10:26",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "['2026년 임시총회'] 달성축협",
-        "url": "https://www.chuksannews.co.kr/news/article.html?no=275084",
-        "date": "12.09 15:07",
+        "title": "전남광주 동물위생시험소, 항생제 내성 감시 우수기관 선정",
+        "url": "https://www.chuksannews.co.kr/news/article.html?no=275094",
+        "date": "12.10 10:08",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "['2026년 임시총회'] 구미칠곡축협",
-        "url": "https://www.chuksannews.co.kr/news/article.html?no=275083",
-        "date": "12.09 15:05",
+        "title": "전국축산물품질평가대상 대통령상에 노하현 농가",
+        "url": "https://www.chuksannews.co.kr/news/article.html?no=275093",
+        "date": "12.10 09:18",
         "source": "",
         "title_en": null,
         "tags": []
@@ -115,41 +117,41 @@
     "channel": "livestock",
     "items": [
       {
-        "title": "안전하게 일할 수 있는 농장이 한돈산업의 미래다",
-        "url": "https://www.pignpork.com/news/articleView.html?idxno=20393",
-        "date": "12.09 06:00",
+        "title": "안성 죽산면 양돈장서 구제역 확진… 안성·진천·음성 일시이동중지",
+        "url": "https://www.pignpork.com/news/articleView.html?idxno=20432",
+        "date": "12.10 09:54",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "한돈 1+등급 출현율 65.08%… 김해 최영정 농가 국무총리상",
-        "url": "https://www.pignpork.com/news/articleView.html?idxno=20418",
-        "date": "12.09 05:57",
+        "title": "양돈용 배합사료 품질 살펴보니… 일부 곰팡이독소 권고기준 넘어",
+        "url": "https://www.pignpork.com/news/articleView.html?idxno=20425",
+        "date": "12.10 05:34",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "한돈연구소, 양돈장 중대재해 예방 나선다… 실무 매뉴얼 발간",
-        "url": "https://www.pignpork.com/news/articleView.html?idxno=20415",
-        "date": "12.09 05:42",
+        "title": "국내산 돈육 재고 평년비 67% 증가… 등심·후지 적체 ‘심각’",
+        "url": "https://www.pignpork.com/news/articleView.html?idxno=20430",
+        "date": "12.10 05:29",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "도매시장 출하지원금 제도, 무엇을 남겼나?",
-        "url": "https://www.pignpork.com/news/articleView.html?idxno=20411",
-        "date": "12.09 05:33",
+        "title": "가축분뇨의 재발견… \"미생물 액비로 경종·축산 상생 실현\"",
+        "url": "https://www.pignpork.com/news/articleView.html?idxno=20428",
+        "date": "12.10 05:16",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "농업계, CPTPP 가입 반대… “농축산업 생산기반 약화 우려”",
-        "url": "https://www.pignpork.com/news/articleView.html?idxno=20410",
-        "date": "12.09 05:25",
+        "title": "포천시, 가축분뇨 처리 체계 손본다… 축산 냄새·온실가스 감축",
+        "url": "https://www.pignpork.com/news/articleView.html?idxno=20426",
+        "date": "12.10 05:07",
         "source": "",
         "title_en": null,
         "tags": []
@@ -217,41 +219,41 @@
     "channel": "economy",
     "items": [
       {
-        "title": "셀프 유상증자로 상폐 회피…증선위, 코스닥 전 대표 등 중수청 고발",
-        "url": "https://view.asiae.co.kr/article/2026120917425567239",
-        "date": "12.09 17:42",
+        "title": "손보업계, 긴급출동 서비스 어려운 섬에 車 경정비키트 지원",
+        "url": "https://view.asiae.co.kr/article/2026121011020452618",
+        "date": "12.10 11:02",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "공정위, 퇴직연금 '수익률 담합 의혹' 증권사 6곳 현장조사",
-        "url": "https://view.asiae.co.kr/article/2026120916435415927",
-        "date": "12.09 16:43",
+        "title": "[슬라맛 롯데]③인니서 내실 다지고, 베트남서 확장…동남아 사업 새판짜기",
+        "url": "https://view.asiae.co.kr/article/2026120916433912233",
+        "date": "12.10 11:02",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "이찬진 \"약탈적 민생 금융범죄 근절…사람 살리는 금융 실천\"",
-        "url": "https://view.asiae.co.kr/article/2026120916230352892",
-        "date": "12.09 16:23",
+        "title": "정부, 고금리 충격 선제 대응…\"취약기업·업종별 신용위험 면밀 점검\"",
+        "url": "https://view.asiae.co.kr/article/2026121010201033147",
+        "date": "12.10 11:01",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "AI 투심 위축·FOMC 경계감에 코스피 5260선 후퇴…코스닥도 하락",
-        "url": "https://view.asiae.co.kr/article/2026120916140721053",
-        "date": "12.09 16:14",
+        "title": "[슬라맛 롯데]②\"리뉴얼 중에도 매출 5% 증가…연매출 700억 넘본다\"",
+        "url": "https://view.asiae.co.kr/article/2026120915521617707",
+        "date": "12.10 11:01",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "\"이게 바로 국장\" 이삭토스트 알바생 영상 뜨자 난데없이 '장중 상한가' 찍은 기업",
-        "url": "https://view.asiae.co.kr/article/2026120915470486489",
-        "date": "12.09 15:56",
+        "title": "\"인플레, 여전히 너무 높은 수준\" 美 추가 긴축 의지…한은 셈법 미치는 영향은",
+        "url": "https://view.asiae.co.kr/article/2026121010375563149",
+        "date": "12.10 11:00",
         "source": "",
         "title_en": null,
         "tags": []
@@ -268,41 +270,41 @@
     "channel": "society",
     "items": [
       {
-        "title": "안보실 \"北탄도미사일, 안보리 결의 위반\"…긴급 안보회의 개최",
-        "url": "https://www.yna.co.kr/view/AKR20261209168400001",
-        "date": "12.09 18:12",
+        "title": "대체복무까지 거부 '완전병역거부자' 징역 1년6개월·법정구속",
+        "url": "https://www.yna.co.kr/view/AKR20261210092700004",
+        "date": "12.10 11:13",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "강금실 \"北, 위협이자 대화 대상…북핵은 체제 생존 보장 수단\"(종합2보)",
-        "url": "https://www.yna.co.kr/view/AKR20261209070152001",
-        "date": "12.09 18:06",
+        "title": "한준호 \"학력 콤플렉스 있었다…저 자신 이기려 애써온 과정\"",
+        "url": "https://www.yna.co.kr/view/AKR20261210092900530",
+        "date": "12.10 11:11",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[속보] \"北 발사 탄도미사일, 800㎞ 이상 비행…정밀분석중\"",
-        "url": "https://www.yna.co.kr/view/AKR20261209169100504",
-        "date": "12.09 17:56",
+        "title": "\"한반도·대만해협 위기 연계 대비해야…지역집단안보체계 필요\"",
+        "url": "https://www.yna.co.kr/view/AKR20261210089000504",
+        "date": "12.10 11:06",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "외교차관, 리투아니아 차관과 첨단산업·방산 협력 논의",
-        "url": "https://www.yna.co.kr/view/AKR20261209160800504",
-        "date": "12.09 17:51",
+        "title": "[속보] 李대통령, 방위사업청장에 김일동 현 차장 임명",
+        "url": "https://www.yna.co.kr/view/AKR20261210092000001",
+        "date": "12.10 11:02",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "헌정회, 與에 \"曺 중대위법 없다…탄핵시 헌정사의 오점될 것\"",
-        "url": "https://www.yna.co.kr/view/AKR20261209161900001",
-        "date": "12.09 17:50",
+        "title": "野 \"한준호 청문회 왜하나\"·與 \"누락이 은폐냐\"…초반부터 공방",
+        "url": "https://www.yna.co.kr/view/AKR20261210083800001",
+        "date": "12.10 10:57",
         "source": "",
         "title_en": null,
         "tags": []
@@ -319,41 +321,41 @@
     "channel": "society",
     "items": [
       {
-        "title": "'의자 묶여 숨진 장애인' 사건 내일 1심 선고…\"앉기도 힘들었다\"",
-        "url": "https://www.yna.co.kr/view/AKR20261209169300004",
-        "date": "12.09 18:12",
+        "title": "법무부, '우수 인권공무원' 14명에 장관 표창",
+        "url": "https://www.yna.co.kr/view/AKR20261210094500004",
+        "date": "12.10 11:13",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[속보] 서울고법, 14일 오후 3시 전체판사회의",
-        "url": "https://www.yna.co.kr/view/AKR20261209169800004",
-        "date": "12.09 18:03",
+        "title": "대체복무까지 거부 '완전병역거부자' 징역 1년6개월·법정구속",
+        "url": "https://www.yna.co.kr/view/AKR20261210092700004",
+        "date": "12.10 11:13",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "'강도살인' 지성오, 여자친구 흉기협박 집유 기간 범행했다",
-        "url": "https://www.yna.co.kr/view/AKR20261209159100063",
-        "date": "12.09 18:00",
+        "title": "[2보] 대법, 이상민 前장관 내란사건 14일 선고…구속만료 전",
+        "url": "https://www.yna.co.kr/view/AKR20261210094700004",
+        "date": "12.10 11:12",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "토마토 바이러스 피해 농가들 \"손실보상 기준 마련하라\"",
-        "url": "https://www.yna.co.kr/view/AKR20261209162400055",
-        "date": "12.09 17:57",
+        "title": "[전주소식] 내년 장애인일자리 540명 모집…올해보다 27명↑",
+        "url": "https://www.yna.co.kr/view/AKR20261210093300055",
+        "date": "12.10 11:12",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "올해 대한민국 출입국자 1억명 돌파…정부수립 이래 최초(종합)",
-        "url": "https://www.yna.co.kr/view/AKR20261209113351004",
-        "date": "12.09 17:53",
+        "title": "[경제스냅] Sh수협은행, 2주간 설득으로 보이스피싱 3억원 피해 막아",
+        "url": "https://www.yna.co.kr/view/AKR20261210094900002",
+        "date": "12.10 11:11",
         "source": "",
         "title_en": null,
         "tags": []
@@ -370,41 +372,41 @@
     "channel": "world",
     "items": [
       {
-        "title": "일본·홍콩서 공항 시스템 장애 발생…항공편 수백편 결항·지연(종합)",
-        "url": "https://www.yna.co.kr/view/AKR20261209128551073",
-        "date": "12.09 17:52",
+        "title": "美상원 차기 은행위원장, AI 기업에 '초강력 규제' 예고",
+        "url": "https://www.yna.co.kr/view/AKR20261210090800009",
+        "date": "12.10 11:07",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "네타냐후 운명은…이스라엘, 내일 아이젠코트 내각 인준 표결",
-        "url": "https://www.yna.co.kr/view/AKR20261209166200079",
-        "date": "12.09 17:50",
+        "title": "인도서 '치명률 75%' 니파바이러스 확산…사망자 5명으로 늘어",
+        "url": "https://www.yna.co.kr/view/AKR20261210091700104",
+        "date": "12.10 11:05",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "베트남 총리 \"미국과 무역협상 마무리…조만간 결과 발표\"",
-        "url": "https://www.yna.co.kr/view/AKR20261209164200084",
-        "date": "12.09 17:41",
+        "title": "[영상] 日 히로시마 치과서 총격…원장·한국국적 85세 용의자 사망",
+        "url": "https://www.yna.co.kr/view/AKR20261210087500704",
+        "date": "12.10 11:03",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "[영상] 단 3곳 남았다고?…유럽 좌파 몰락의 진짜 이유(ft.강유덕 교수)",
-        "url": "https://www.yna.co.kr/view/AKR20261209159500797",
-        "date": "12.09 17:33",
+        "title": "ASML, 美매치법안 진전에 '자해·무역전쟁 촉발' 경고",
+        "url": "https://www.yna.co.kr/view/AKR20261210073800009",
+        "date": "12.10 11:01",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "재경부, AI 기업 해외 진출 지원…KSP 민간 참여 확대",
-        "url": "https://www.yna.co.kr/view/AKR20261209159300002",
-        "date": "12.09 17:30",
+        "title": "매파 연준에도 엔/달러환율 소폭 하락…美장기금리 하락 영향",
+        "url": "https://www.yna.co.kr/view/AKR20261210086200073",
+        "date": "12.10 10:53",
         "source": "",
         "title_en": null,
         "tags": []
