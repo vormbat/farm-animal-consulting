@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-11 04:47 KST",
+  "collected_at": "2026-12-12 05:58 KST",
   "source_url": "https://www.poultry.or.kr/",
   "stale": false,
   "stale_fields": [],
-  "date_label": "12/10",
+  "date_label": "12/11",
   "rows": [
     {
       "grade": "대",
@@ -12,7 +12,7 @@
       "today": 1100,
       "yesterday": 1100,
       "last_month": 1300,
-      "last_year": 2100
+      "last_year": 2000
     },
     {
       "grade": "중",
@@ -21,7 +21,7 @@
       "today": 1200,
       "yesterday": 1200,
       "last_month": 1400,
-      "last_year": 2200
+      "last_year": 2100
     },
     {
       "grade": "소",
@@ -30,7 +30,7 @@
       "today": 1300,
       "yesterday": 1300,
       "last_month": 1500,
-      "last_year": 2300
+      "last_year": 2200
     },
     {
       "grade": "병아리",
