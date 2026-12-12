@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-11 19:46 KST",
+  "collected_at": "2026-12-12 14:00 KST",
   "source_url": "https://www.chuksannews.co.kr/news/section_list_all.html?sec_no=2",
   "stale": false,
   "stale_fields": [],
@@ -12,6 +12,14 @@
     "note": "chuksannews.co.kr · 종합",
     "channel": "livestock",
     "items": [
+      {
+        "title": "김해축협, 이웃돕기 성금 1천만원 기탁",
+        "url": "https://www.chuksannews.co.kr/news/article.html?no=275108",
+        "date": "12.12 11:00",
+        "source": "",
+        "title_en": null,
+        "tags": []
+      },
       {
         "title": "부울경 축협, 조사료 수급 안정·사업 협력 강화 모색",
         "url": "https://www.chuksannews.co.kr/news/article.html?no=275107",
@@ -40,14 +48,6 @@
         "title": "생산비 상승·저탄소 축산 대응…경상국립대, 한우 유관기관과 손잡다",
         "url": "https://www.chuksannews.co.kr/news/article.html?no=275103",
         "date": "12.10 14:30",
-        "source": "",
-        "title_en": null,
-        "tags": []
-      },
-      {
-        "title": "수입 벌꿀 대응 방안 모색…양봉산업 생존 전략 논의",
-        "url": "https://www.chuksannews.co.kr/news/article.html?no=275101",
-        "date": "12.10 13:45",
         "source": "",
         "title_en": null,
         "tags": []
@@ -217,41 +217,41 @@
     "channel": "economy",
     "items": [
       {
-        "title": "석유최고가격 60원 내린다…휘발유 1724원·경유 1713원",
-        "url": "https://view.asiae.co.kr/article/2026121117555872660",
-        "date": "12.11 18:00",
+        "title": "\"요즘 누가 명품 사나\" 난리더니…루이뷔통 회장 제치고 유럽 최고 부자 된 이 사람",
+        "url": "https://view.asiae.co.kr/article/2026121213312875372",
+        "date": "12.12 13:35",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "신현송, 최태원 '금리 인상' 질문에 \"집무실에 '호미' 뒀다\"…선제 대응 강조",
-        "url": "https://view.asiae.co.kr/article/2026121117464457213",
-        "date": "12.11 17:46",
+        "title": "BNK금융, 자회사 5곳 대표 최종후보 선정",
+        "url": "https://view.asiae.co.kr/article/2026121213123059152",
+        "date": "12.12 13:12",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "\"반도체 집중, 투자 사이클 바뀌면 충격 커진다…성장 경로 다변화해야\"",
-        "url": "https://view.asiae.co.kr/article/2026121116562160612",
-        "date": "12.11 17:00",
+        "title": "\"떨어질 때 사라며\" 믿고 물 탄 개미 어쩌나…역대 가장 긴 하락장, 바닥은 아직",
+        "url": "https://view.asiae.co.kr/article/2026121210493887423",
+        "date": "12.12 10:49",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "\"고속도로 터널 내 화재, 초기에 잡는다\" 도공, 시범 설치·운영",
-        "url": "https://view.asiae.co.kr/article/2026121116171776496",
-        "date": "12.11 16:17",
+        "title": "\"내가 뭘 좋아하는지 너는 알잖아\"…'개인 비서' 자처, 취향까지 챙겨준다는 네이버 AI",
+        "url": "https://view.asiae.co.kr/article/2026121209501742339",
+        "date": "12.12 09:57",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "메리츠금융그룹, 한정원 부사장 승진…정기임원 18명 인사",
-        "url": "https://view.asiae.co.kr/article/2026121115063536823",
-        "date": "12.11 15:06",
+        "title": "\"금덩이를 올렸네\"…50만원 넘는 크리스마스 케이크, 먹고 싶어도 못 먹는 까닭",
+        "url": "https://view.asiae.co.kr/article/2026120815575041219",
+        "date": "12.12 09:35",
         "source": "",
         "title_en": null,
         "tags": []
@@ -268,41 +268,41 @@
     "channel": "society",
     "items": [
       {
-        "title": "이임성 조작기소 특검, 내란특검 면담…법조윤리위원장도 사임(종합)",
-        "url": "https://www.yna.co.kr/view/AKR20261211115451004",
-        "date": "12.11 18:56",
+        "title": "대구과학고 총학생회, 고교단위 첫 대법원장 탄핵 관련 시국선언",
+        "url": "https://www.yna.co.kr/view/AKR20261212031600053",
+        "date": "12.12 12:57",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "인천가정법원 판사회의…대법원장 탄핵 관련 논의 없어(종합)",
-        "url": "https://www.yna.co.kr/view/AKR20261211081451065",
-        "date": "12.11 18:46",
+        "title": "與 \"큰흠 없다면서 볼모삼나\"…외교장관 후보 보고서 채택 요구",
+        "url": "https://www.yna.co.kr/view/AKR20261212029800001",
+        "date": "12.12 11:53",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "진보당 \"전남광주시의원 의정비 인상안 철회해야\"",
-        "url": "https://www.yna.co.kr/view/AKR20261211166900054",
-        "date": "12.11 18:29",
+        "title": "조국 \"曺직무정지된 지금이 적기\"…與에 법원행정처 폐지 압박",
+        "url": "https://www.yna.co.kr/view/AKR20261212029500001",
+        "date": "12.12 11:47",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "국힘, 내주 曺탄핵반대 현장 의총 집중 추진…해외출장 전면금지",
-        "url": "https://www.yna.co.kr/view/AKR20261211163700001",
-        "date": "12.11 18:28",
+        "title": "국힘 \"청문회서 무능 노출\"…강금실·한준호 낙마공세 고삐",
+        "url": "https://www.yna.co.kr/view/AKR20261212028800001",
+        "date": "12.12 11:42",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "김형연 \"사법 쿠데타\" vs 한동훈 \"판결 보복\"…曺탄핵 맞장토론",
-        "url": "https://www.yna.co.kr/view/AKR20261211161600001",
-        "date": "12.11 18:19",
+        "title": "2년전 계엄 규탄 앞장선 대학생들…이번엔 대법원장 탄핵 반대",
+        "url": "https://www.yna.co.kr/view/AKR20261212024700004",
+        "date": "12.12 11:09",
         "source": "",
         "title_en": null,
         "tags": []
@@ -319,41 +319,41 @@
     "channel": "society",
     "items": [
       {
-        "title": "여수서 AI로 불법 합성물 제작한 중학생 입건",
-        "url": "https://www.yna.co.kr/view/AKR20261211171500054",
-        "date": "12.11 19:19",
+        "title": "장세일 영광군수 직권남용 혐의 송치 예정…장 군수 혐의 부인(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261211113951054",
+        "date": "12.12 13:42",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "경남도의회 예결위, 내년도 도교육청 예산 52여억원 순감액",
-        "url": "https://www.yna.co.kr/view/AKR20261211171200052",
-        "date": "12.11 19:18",
+        "title": "[부고] 정윤주(연합뉴스 기자)씨 조모상",
+        "url": "https://www.yna.co.kr/view/AKR20261212032500004",
+        "date": "12.12 13:31",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "웅진씽크빅, 또 개인정보 유출…보호자·자녀 이름 등 탈취",
-        "url": "https://www.yna.co.kr/view/AKR20261211169600030",
-        "date": "12.11 19:07",
+        "title": "대구과학고 총학생회, 고교단위 첫 대법원장 탄핵 관련 시국선언",
+        "url": "https://www.yna.co.kr/view/AKR20261212031600053",
+        "date": "12.12 12:57",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "옛 전남도청 운영할 '국립5·18민주항쟁역사관' 신설",
-        "url": "https://www.yna.co.kr/view/AKR20261211169700054",
-        "date": "12.11 19:02",
+        "title": "내란특수본, 'YTN 민영화 부당개입 의혹' 강경성 전 차관 조사",
+        "url": "https://www.yna.co.kr/view/AKR20261212031300004",
+        "date": "12.12 12:53",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "이임성 조작기소 특검, 내란특검 면담…법조윤리위원장도 사임(종합)",
-        "url": "https://www.yna.co.kr/view/AKR20261211115451004",
-        "date": "12.11 18:56",
+        "title": "경기교육청, 교원 살해 협박에 무술유단자 경호원 학교에 배치",
+        "url": "https://www.yna.co.kr/view/AKR20261212031500061",
+        "date": "12.12 12:47",
         "source": "",
         "title_en": null,
         "tags": []
@@ -370,41 +370,41 @@
     "channel": "world",
     "items": [
       {
-        "title": "EU 집행위원장 \"3연임 의사 없어…가족과 더 많은 시간 보낼 것\"",
-        "url": "https://www.yna.co.kr/view/AKR20261211173700098",
-        "date": "12.11 19:40",
+        "title": "'가능한 사랑', BBC 올해 최고의 영화 26편 선정",
+        "url": "https://www.yna.co.kr/view/AKR20261212032100009",
+        "date": "12.12 13:13",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "\"버넘, 'AI 연구소에 외부 안전평가자 배치' 트럼프 설득 나서\"",
-        "url": "https://www.yna.co.kr/view/AKR20261211169300085",
-        "date": "12.11 18:59",
+        "title": "美 정부 셧다운 위기 모면…임시 예산안 막판 통과(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261212028351009",
+        "date": "12.12 13:03",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "병력난 우크라 '구금·학대' 징집 논란…\"인권침해 민원 최다\"",
-        "url": "https://www.yna.co.kr/view/AKR20261211166500109",
-        "date": "12.11 18:52",
+        "title": "영화 '업' 현실로…美 풍선 600개 달고 '하늘 나는 집' 도전",
+        "url": "https://www.yna.co.kr/view/AKR20261212030800009",
+        "date": "12.12 12:38",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "美의회 찾은 이민자 어린이들…성탄절 앞두고 구금시설 폐쇄 호소",
-        "url": "https://www.yna.co.kr/view/AKR20261211158200009",
-        "date": "12.11 18:28",
+        "title": "中연구진 \"中희토류 매장량 전 세계 90%\"…美추정치 웃돌아",
+        "url": "https://www.yna.co.kr/view/AKR20261212030600083",
+        "date": "12.12 12:25",
         "source": "",
         "title_en": null,
         "tags": []
       },
       {
-        "title": "日서 훈련용 소형 항공기 해상서 실종…기체 일부 추정 부품 발견",
-        "url": "https://www.yna.co.kr/view/AKR20261211162900073",
-        "date": "12.11 18:05",
+        "title": "스페이스X, 데이터센터에 19ｍ 방음벽…만리장성보다 높아",
+        "url": "https://www.yna.co.kr/view/AKR20261212029400075",
+        "date": "12.12 11:44",
         "source": "",
         "title_en": null,
         "tags": []
